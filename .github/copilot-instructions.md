@@ -142,6 +142,43 @@ Use species/form/CP/IVs to identify specimens; request another detail only if
 needed to distinguish duplicates. An optional in-game review tag can help, but
 is not a required input or evidence that the records are synchronized.
 
+## Web lookup of PvP IV rankings
+
+The user supplies species/form, IVs, and CP, not league PvP rankings. Retrieve
+relevant rankings from web tools such as
+[GO Hub's PvP IV Checker](https://db.pokemongohub.net/tools/pvp-iv-checker).
+Use browser interaction when results are calculated dynamically rather than
+available in fetched page text. Do not ask the user to supply rankings by default.
+
+Check relevant evolutions and exact forms, not just the captured species.
+Treat a checker's family comparison as hypothetical comparisons, not proof that
+every displayed form is an available evolution path.
+Use level 50 without Best Buddy and the full 0-15 IV comparison pool as the
+standard assumption unless the user specifies otherwise. Label that assumption,
+compare level 40 when affordability matters, and identify level 51 explicitly.
+
+Record the source URL, lookup date, species/form, league CP limit, maximum level,
+comparison pool, overall IV rank, stat-product percentage, target level, and
+target CP. Keep filtered-pool rank distinct from overall rank. Do not conflate
+stat-product percentage with percentile, appraisal percentage, or win rate.
+Do not assume older inventory percentages use the same metric or settings.
+
+Verify that the owned specimen can actually reach the proposed league build:
+use current CP/level and evolved CP to detect candidates already above the cap.
+Pokemon cannot be powered down. A theoretical high rank at a lower level does
+not make an over-levelled specimen eligible. Label calculated estimates and
+request an in-game evolution preview or other verification when needed.
+
+Evaluate species viability, moves, and team fit separately using current sources
+such as PvPoke or GO Hub's battle analysis. An excellent IV rank alone does not
+justify retention or investment. Reuse verified results with matching settings
+rather than repeating identical lookups.
+
+If a lookup fails, report the failure and try another accessible reputable
+checker before marking the result unverified. Never invent a rank or substitute
+an unrelated percentage. Preserve a verification hold when missing data could
+materially change a transfer or spending decision.
+
 ## Review and update workflow
 
 1. Confirm relevant record freshness, current storage counts, and new changes.
