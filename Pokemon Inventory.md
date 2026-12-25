@@ -1,6 +1,6 @@
-# Pokemon GO Kept Inventory Audit Report (v41)
+# Pokemon GO Kept Inventory Audit Report (v43)
 
-Updated from v40 using confirmed in-game transfers, user-reported captures, form corrections, and Poké Genie PvP ratings.
+Updated from v42 with confirmed decisions, pending transfer, and unreviewed catch queue.
 
 |Name|CP|IV (Atk/Def/HP)|Special Attributes|Type|Best Use|Notes|
 |-|-:|-|-|-|-|-|
@@ -30,6 +30,7 @@ Updated from v40 using confirmed in-game transfers, user-reported captures, form
 |Bellsprout|809|12/10/14|Standard / XS Size|Standard|Grass/Poison Collection / Victreebel Base|Added from Batch 1 screenshot|
 |Bergmite|730|0/13/14|Standard|Standard|Avalugg PvP|KEEP; GL 97.45%, UL 99.01%|
 |Bergmite|715|5/11/10|Standard|Standard|Ice Collection / Avalugg Base|Added from Batch 6 screenshot; 2021 catch|
+|Bergmite|746|13/3/13|XXL|Standard|Avalugg / size collection|KEEP confirmed; GL 95.44%, UL 93.35%|
 |Bidoof|502|13/15/14|Favorited|Standard|Normal Collection / Bibarel Base|Added from Batch 4 screenshot; 2021 catch|
 |Blastoise|1395|15/14/12|Reported Clone / Event Raid|Special form unverified|Collection / Mega candidate|Event clone reported; verify visual form in game|
 |Blastoise|1390|13/14/15|Reported Clone / Event Raid|Special form unverified|Collection / Mega candidate|Second event specimen; preserve|
@@ -56,9 +57,10 @@ Updated from v40 using confirmed in-game transfers, user-reported captures, form
 |Carvanha|417|10/13/15|Favorited|Mega Candidate|Water/Dark Collection / Mega Base|84% IV (15 HP) Mega Sharpedo candidate|
 |Castform|1301|5/6/12|Standard|Standard|Normal Collection|Added from Batch 4 screenshot; 2022 catch|
 |Caterpie|231|7/2/5|Standard/ XXS Size|Standard|Bug Collection|Added from Batch 1 screenshot|
-|Cetoddle|547|14/14/13|Favorited|Standard|Ice Collection / Cetitan Base|Added from Batch 7 screenshot|
+|Cetoddle|547|14/14/13|Favorited|Standard|Ice Collection / Cetitan Base|KEEP; GL 95.75%, UL 95.69%|
 |Chansey|1012|11/14/13|Favorited|Standard|Gym Defender / Blissey Base|Added from Batch 2 screenshot; 2022 catch|
-|Charcadet|394|11/12/14|Favorited|Standard|Fire Collection / Armarouge-Ceruledge Base|Added from Batch 7 screenshot|
+|Charcadet|394|11/12/14|Favorited|Standard|Fire Collection / Armarouge-Ceruledge Base|KEEP; Armarouge GL 94.92%, UL 94.60%; Ceruledge GL 93.22%, UL 95.73%; suggested Ceruledge evolution, not evolved|
+|Charcadet|408|14/13/14|Standard|Standard|Armarouge / Ceruledge evolution|KEEP confirmed; both reported GL 96.57%, UL 96.24%; suggested Armarouge evolution, not evolved|
 |Charizard|1631|14/15/12|Reported Clone / Event Raid|Special form unverified|Collection / Mega candidate|Best-IV of two event Charizard|
 |Charizard|1616|13/15/10|Reported Clone / Event Raid|Special form unverified|Collection / trade|Second event specimen; preserve|
 |Charmander|399|12/13/10|Standard|Standard|Fire Starter Backup|78% IV; hold for future Blast Burn event|
@@ -95,7 +97,7 @@ Updated from v40 using confirmed in-game transfers, user-reported captures, form
 |Deino|622|15/12/12|Favorited / XS Size|Standard|Dark/Dragon Raid Attacker / Hydreigon Base|Added from Batch 6 screenshot|
 |Deino|445|14/12/15|Research Encounter / Favorited|Standard|Dark/Dragon Raid Attacker|91% IV staged Hydreigon backup (favorited in Batch 6)|
 |Delcatty|411|14/8/13|Standard|Standard|Normal Collection|Added from Batch 4 screenshot; 2022 catch|
-|Delibird|40|5/1/8|Costume|Standard|Collection|KEEP; only Delibird|
+|Delibird|865|10/8/12|Costume|Standard|Costume collection|KEEP confirmed; same costume as transferred 40, 736 and 193|
 |Dewott|728|13/12/13|Favorited|Standard|Water Starter / Samurott Base|Added from Batch 5 screenshot|
 |Dewpider|176|5/10/14|Standard / XL Size|Standard|Water/Bug Collection / Araquanid Base|Added from Batch 6 screenshot|
 |Dewpider|142|13/1/4|Shadow|Shadow|PvP evaluation|Shadow Araquanid; moderate preliminary PvP assessment|
@@ -110,8 +112,8 @@ Updated from v40 using confirmed in-game transfers, user-reported captures, form
 |Donphan|1262|12/14/12|Favorited|Standard|Ground Collection / Great League Range|KEEP; GL 94.94%, UL 95.75%; 2026 catch|
 |Dragonair|741|14/10/13|Favorited|Standard|Dragon Collection / Dragonite Base|Added from Batch 2 screenshot|
 |Dragonite|1941|15/14/14|Favorited|Standard|Dragon/Flying Raid Attacker|Added from Batch 2 screenshot|
-|Drampa|1225|13/11/15|Favorited|Standard|Dragon/Normal Collection|Added from Batch 6 screenshot|
-|Drampa|1223|14/11/13|Research Encounter / Favorited|Standard|Collection / Dragon-Normal|84% IV (14 Atk) research catch (favorited in Batch 7)|
+|Drampa|1225|13/11/15|Favorited|Standard|Dragon/Normal Collection|KEEP; GL 93.68%, UL 96.47%|
+|Drampa|1238|15/12/15|Standard|Standard|General use / PvP|KEEP confirmed; GL 94.99%, UL 96.36%|
 |Dratini|674|11/10/13|Shadow|Shadow|Dragon/Flying Shadow Raid Attacker|Added from Batch 2 screenshot|
 |Drifloon|806|15/15/7|Favorited|Standard|Ghost/Flying Collection / Drifblim Base|Added from Batch 4 screenshot; 2021 catch|
 |Drilbur|1081|15/15/9|Favorited|Standard|Ground/Steel Raid Attacker / Excadrill Base|Confirmed IVs; primary regular Excadrill raid investment candidate|
@@ -173,8 +175,9 @@ Updated from v40 using confirmed in-game transfers, user-reported captures, form
 |Frillish (Blue)|710|14/14/15|XL Size / Favorited|Standard|Water/Ghost Collection / Jellicent Base|96% IV (15 HP) top XL Blue Frillish (favorited in Batch 5)|
 |Frillish (Blue)|691|11/14/14|Blue Form / Favorited|Standard|Water/Ghost Collection / PvP|87% IV Blue backup (favorited in Batch 5)|
 |Frillish (Pink)|699|14/11/13|Pink Form / Favorited|Standard|Water/Ghost Collection|84% IV Pink form variant (favorited in Batch 5)|
-|Fuecoco|629|14/13/13|Favorited|Standard|Fire Starter / Skeledirge Base|Added from Batch 7 screenshot|
-|Fuecoco|473|15/13/11|Research Encounter / Favorited|Standard|Fire Starter / Raid Attacker|87% IV (15 Atk); hold for future Blast Burn Skeledirge event (favorited in Batch 7)|
+|Fuecoco|629|14/13/13|Favorited|Standard|Fire Starter / Skeledirge Base|KEEP; Skeledirge GL 95.94%, UL 95.06%|
+Skeledirge GL 95.67%, UL 94.41%; retain row until confirmed|
+|Fuecoco|169|8/9/11|Standard|Standard|Skeledirge Ultra League|KEEP confirmed; GL 94.68%, UL 96.85%|
 |Furfrou|882|13/10/15|Favorited|Standard|Normal Collection|Added from Batch 6 screenshot|
 |Gabite|1402|10/14/15|Favorited|Standard|Dragon/Ground Raid Attacker|87% IV stage-2 hold for Earth Power event (favorited in Batch 5)|
 |Gabite|1034|11/12/14|Caught 2021 / Favorited|Standard|Collection / Legacy Year|82% IV 2021 catch (favorited in Batch 5); 2021 catch|
@@ -235,7 +238,7 @@ Updated from v40 using confirmed in-game transfers, user-reported captures, form
 |Hypno|955|7/14/12|Standard|Standard|Psychic Collection / Great League Range|Added from Batch 2 screenshot|
 |Impidimp|439|13/11/13|Hatched / Favorited|Standard|Dark/Fairy Collection / Grimmsnarl Base|82% IV hatched roll (favorited in Batch 7)|
 |Incineroar|1249|12/13/11|Standard|Standard|Fire/Dark Collection / Great League Range|Added from Batch 6 screenshot|
-|Indeedee|1382|14/13/15|Hatched|Standard|Collection|Kept from daily catches; strong hatched IV spread|
+|Indeedee|1382|14/13/15|Hatched; hair-up form (user reported)|Standard|Collection|KEEP; form reported as male|
 |Indeedee|1358|15/15/12|Female, hair-down|Standard|Collection|KEEP|
 |Inkay|506|12/11/15|Shadow / Favorited|Shadow|Dark/Psychic Shadow Hold|84% IV (15 HP) top Shadow Inkay (favorited in Batch 6)|
 |Inteleon|2479|12/15/10|Gigantamax / Favorited|Dynamax / G-Max|Water Raid Attacker / Max Battles|Powered-up Gigantamax Inteleon (2479 CP confirmed in Batch 7)|
@@ -315,7 +318,7 @@ Updated from v40 using confirmed in-game transfers, user-reported captures, form
 |Meowstic|1198|15/15/10|Purified / Favorited|Dynamax|Max Battles / Psychic Attacker|Added from Batch 6 screenshot|
 |Meowth (Alolan)|323|12/12/12|Alolan Form|Standard|Dark Collection|Added from Batch 1 screenshot|
 |Meowth (Galarian)|151|15/15/7|Galarian Form / Favorited|Standard|Steel Collection / Perrserker Base|Added from Batch 1 screenshot|
-|Metagross|3904|14/14/14|Favorited / XL Size|Mega Candidate|Steel/Psychic Raid Attacker / Mega Base|Added from Batch 4 screenshot|
+|Metagross|3904|14/14/14|Favorited / XL Size|Mega Candidate|Steel/Psychic Raid Attacker / Mega Base|KEEP; Bullet Punch + Meteor Mash; XL size|
 |Metapod|252|14/15/14|Favorited|Dynamax|Max Battles / Bug Collection|Added from Batch 1 screenshot|
 |Mewtwo|1785|14/13/10|Reported Armored / Event Raid|Special form unverified|Collection / PvP|Confirm Armored form and Psystrike in game|
 |Mienfoo|771|13/12/14|Favorited|Standard|Fighting Collection / Mienshao Base|Added from Batch 5 screenshot; 2021 catch|
@@ -593,15 +596,42 @@ Updated from v40 using confirmed in-game transfers, user-reported captures, form
 |Zigzagoon (Galarian)|286|15/13/14|Favorited / Galarian|Standard|Not assessed|Added from Batch 3, image 5 (2026-12-17\_00-32-36\_000.png)|
 |Zoroark|1077|14/14/10|Standard|Standard|Not assessed|Added from Batch 5 image 5 (2026-12-17\_00-36-02\_000.png)|
 |Zorua|115|12/7/14|Standard|Standard|Not assessed|Added from Batch 5 image 5 (2026-12-17\_00-36-02\_000.png)|
-|Zubat|299|15/9/4|Shadow, 2021 catch|Shadow|Trade reserve|KEEP; GL 91.39%, UL 91.08%|
-|Zubat|229|15/9/4|Shadow|Shadow|Not assessed|Added from Batch 1, image 3 (2026-12-17\_00-28-20\_000.png); 2021 catch|
-|Zubat|218|4/15/13|Shadow|Shadow|Not assessed|Added from Batch 1, image 3 (2026-12-17\_00-28-20\_000.png)|
+|Zubat|299|15/9/4|Shadow / 2021 catch|Shadow|Shadow collection|KEEP; GL 91.39%, UL 91.08%; Shadow Pokemon cannot be traded|
+|Zubat|218|4/15/13|Shadow|Shadow|Shadow Golbat Great League|KEEP; GL 96.14%, UL 93.18%|
 |Zubat|177|10/14/12|Standard|Standard|Golbat PvP|KEEP; GL 95.85%, UL 95.39%|
 |Zygarde|1045|15/15/13|Legendary / Favorited|Standard|Not assessed|Added from Batch 6 image 4 (2026-12-17\_00-37-25\_000.png)|
 
-## Reconciliation notes
-- Confirmed transfers since v40 are excluded when present; new captures approved to KEEP are included.
-- The 2021 Shadow Zubat 299 is retained as a trade reserve; a Lucky Trade is not guaranteed solely by its catch year.
-- The PvP percentages are user-provided Poké Genie rankings, not battle win probabilities.
-- Pending review: Absol 686 and further alphabetic inventory review.
-- Source: Pokemon Inventory v40.md and user-confirmed review decisions in this conversation.
+
+## v43 reconciliation and decisions
+
+- Source: v42 (593 inventory records). New v43: 596 inventory records, comprising 5 confirmed KEEP additions and 2 confirmed transferred existing records removed. No other baseline records removed.
+- Removed from inventory: Costume Delibird 40 (5/1/8), Drampa 1223 (14/11/13). Also confirmed transferred but never in baseline: Caterpie 76 (12/10/7), Costume Delibird 736 (8/8/11), Costume Delibird 193 (5/14/9).
+- Fuecoco 473 (15/13/11): transfer approved, but completion not confirmed. **Still listed** pending confirmation.
+- Costume Delibird 865 kept. Charcadet 408 and 394 both kept; evolution assignments are suggestions, not completed evolutions.
+- The following newly reported catches are **pending review**, not part of the confirmed-KEEP main table. Do not interpret omission as transferred.
+
+|Pokemon|CP|IVs|Attributes|Status|
+|---|---:|---|---|---|
+|Grimer|57|8/15/9|XL|REVIEW, no decision|
+|Kadabra|1654|3/15/11|Standard|REVIEW, no decision|
+|Miltank|1213|10/6/15|Standard|REVIEW, no decision|
+|Nidoran|201|3/11/15|Form not confirmed|REVIEW, no decision|
+|Rattata|361|11/11/6|Standard|REVIEW, no decision|
+|Sandshrew|987|13/2/0|Ground / Kanto|REVIEW, no decision|
+|Sandshrew|262|7/8/9|Shadow / Alolan Ice|REVIEW, no decision|
+|Scorbunny|581|10/10/11|Standard|REVIEW, no decision|
+|Snorunt|364|13/13/10|Standard|REVIEW, no decision|
+|Snorunt|130|7/7/15|Standard|REVIEW, no decision|
+|Snover|497|13/10/6|Standard|REVIEW, no decision|
+|Snover|267|6/11/10|Standard|REVIEW, no decision|
+|Spheal|314|8/5/10|Standard|REVIEW, no decision|
+|Tangela|221|11/12/5|Standard|REVIEW, no decision|
+|Vanillite|511|13/0/12|Standard|REVIEW, no decision|
+|Vanillite|420|14/13/6|Standard|REVIEW, no decision|
+|Zubat|213|7/6/12|Shadow|REVIEW, no decision|
+
+### Verification notes
+- All 596 primary rows have 7 fields, numeric CP, and valid 0–15 IVs.
+- Existing same-CP/IV records with different special forms (such as Trapinch) are intentionally preserved.
+- Inventory is a user-reported ledger, not a live synchronization with Pokémon GO or OneDrive.
+
