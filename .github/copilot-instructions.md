@@ -113,13 +113,40 @@ of keeps per family; multiple attackers or branching evolutions may be justified
 Consider regional forms and branches without treating them as interchangeable.
 Preserve unevolved research reserves and all individual protection safeguards.
 
-Summarize each family with current holdings, required roles, proposed keeps,
-verification holds, transfer candidates, and projected slots recovered.
+Summarize family holdings and reasons concisely within each review batch,
+including proposed keeps, verification holds, transfer candidates, and projected
+slots recovered. Expand the comparison when it could change a decision.
 
 Then compare across families for overall type coverage and battle-role redundancy.
 An upgrade must justify its value against the existing roster, not merely be the
 best specimen in its family. Keep and invest are separate decisions: useful
 reserves need not enter the active build queue.
+
+## Batched, multi-pass reviews
+
+Review recent catches first unless the user chooses another scope. Group them by
+evolutionary family and process five families per batch by default; use ten
+when the batch remains manageable. Do not pause after every family. Collect
+only material clarifications, then give a concise batch summary and present
+identifiable transfer candidates for the user's decision.
+
+Use a quick first pass to sort specimens into clear keeps, proposed transfers,
+and second-pass holds. Apply the normal individual, family, research, event,
+trade and protection safeguards before proposing transfers; an uncertain case
+is a hold, not a forced decision. Include specific comparisons and reasons, but
+defer detailed battle analysis and PvP IV lookups unless needed for a safe
+first-pass decision. Do not call a tentative outcome a definite transfer.
+
+In the second pass, investigate only unresolved holds and investments, including
+PvP viability and IV rankings where relevant. Keep previously reviewed holds
+visible when starting a new batch or session. A first pass is not the same as
+a completed final decision.
+
+At each batch summary, report progress as reviewed families out of the known
+total, for example "5 of 13 families"; separately count families or specimens
+still held for a second pass. Define the scope and denominator, update them if
+the intake changes, and use counts without a percentage when the total is
+unknown. Distinguish initial review progress from final resolution.
 
 ## Manual catch intake
 
@@ -133,19 +160,27 @@ Normalize obvious spelling errors only when the species is unambiguous. Preserve
 reported form, costume, shadow, and size details. Do not confuse XL size with
 Candy XL or a powered-up level. Ask targeted questions for meaningful ambiguity,
 such as Nidoran sex, a branching evolution's required sex, or an unclear form.
-Do not invent unreported shiny, Max eligibility, moves, or capture dates.
+Do not routinely ask the user to reconfirm whether every specimen has special
+attributes or a personal keep reason; assume known details are supplied with
+the intake. Ask only when a specific missing fact materially changes the
+decision, and keep a verification hold when appropriate. At the final proposed
+transfer batch, give each candidate's comparison and reason and invite the user
+to flag exceptions before acting. Do not invent unreported shiny, Max
+eligibility, moves, or capture dates.
 
 Treat explicitly labeled examples as format demonstrations, not new inventory.
 For actual intake, distinguish new captures from corrections to existing rows,
 avoid importing the same batch twice, and reconcile counts before and after.
 Use species/form/CP/IVs to identify specimens; request another detail only if
 needed to distinguish duplicates. An optional in-game review tag can help, but
-is not a required input or evidence that the records are synchronized.
+is not a required input or evidence that the records are synchronized. Record
+an in-game tag as a tag; do not treat it alone as proof of a catch date.
 
 ## Web lookup of PvP IV rankings
 
-The user supplies species/form, IVs, and CP, not league PvP rankings. Retrieve
-relevant rankings from web tools such as
+The user supplies species/form, IVs, and CP, not league PvP rankings. For a
+relevant PvP assessment, including any needed for a safe first-pass decision,
+retrieve rankings from web tools such as
 [GO Hub's PvP IV Checker](https://db.pokemongohub.net/tools/pvp-iv-checker).
 Use browser interaction when results are calculated dynamically rather than
 available in fetched page text. Do not ask the user to supply rankings by default.
@@ -188,8 +223,10 @@ materially change a transfer or spending decision.
    required specimens, evolution items, candy, or other scarce resources.
 4. Review catches against existing holdings and verified research/event needs.
 5. Return keep, transfer candidate, or verification hold decisions with reasons.
-6. Present an identifiable proposed action batch and projected storage headroom.
-7. The user approves and performs actions in-game.
+6. Present an identifiable proposed action batch and projected storage headroom;
+   invite exceptions and let the user approve individual specimens.
+7. Record the user's approvals, deferrals and holds separately. The user performs
+   approved actions in-game and reports which were completed.
 8. Update inventory only from confirmed catches, transfers, evolutions, trades,
    resource changes, or research progress. Reconcile counts and flag discrepancies.
 9. Reconcile `Recommended Actions.md` and end the session with a prioritized
@@ -205,9 +242,11 @@ Identify specimens by species, form, CP, and IVs when available. If these do not
 distinguish duplicates, ask for another identifying detail before removal.
 
 For each transfer candidate, include the comparison or reason, relevant
-research/event/trade safeguards, and any missing information. If safe candidates
-cannot meet the target, report the shortfall and offer alternatives rather than
-forcing questionable transfers.
+research/event/trade safeguards, and only material unresolved information. Do
+not ask the user to repeat generic attribute or personal-exception checks on
+each specimen; present the proposed batch for exception-flagging before any
+transfer. If safe candidates cannot meet the target, report the shortfall and
+offer alternatives rather than forcing questionable transfers.
 
 ## Persistent recommended actions
 
@@ -266,6 +305,10 @@ reserves and longer-term candidates separate from immediate investments.
   Reassess or release reservations after confirmed completion; do not preserve
   generic "research holds" indefinitely. Release makes a specimen eligible for
   review, not automatically approved for transfer.
+- Do not reserve every evolvable specimen for a generic evolution task. Compare
+  practical alternatives and reserve only enough suitable, affordable options
+  for the task; state the reason and release condition for each. Existing
+  explicit reservations remain protected until appropriately reassessed.
 
 ## Battle and item planning
 
@@ -300,13 +343,12 @@ record history. Git cannot undo an in-game transfer.
 Do not commit, push, rewrite history, or revert existing changes without the
 user's request. Preserve unrelated work and review only intended changes.
 
-## Next steps after the initial planning session
+## Starting a new session
 
-The inventories have not yet been reconciled or changed under this workflow.
-The next working session should verify current Pokemon holdings, refresh research
-from screenshots, collect item counts, and pilot the review on a few families.
-Apply cross-family checks before scaling up safe duplicate and obsolete-hold
-reviews or selecting battle investments.
+Read the current inventories and action backlog before reviewing new catches.
+Carry forward unresolved holds and research reservations without repeating the
+initial interview. Records are snapshots: reconcile reported changes and storage
+counts, flag discrepancies, and do not assume past recommendations were acted on.
 
 These instructions preserve the agreed approach; they are not blanket approval
 to transfer, discard, evolve, power up, spend resources, or restructure records.

@@ -8,12 +8,12 @@
 
 **Reward notation:** `Task -> reward`; `Stage completion -> rewards`. A Pokémon name followed by “encounter” means a catch encounter, not a guaranteed particular IV or shiny.
 
-## Master tracker (screenshot-verified state)
+## Master tracker (screenshot-derived state; user updates noted)
 
 | Priority | Project | Current | Remaining visible objective | Subsequent stages |
 |---|---|---|---|---|
-| Daily | A Ripple in Time | **6/8** | Visit PokéStops 7 days in a row **4/7**; use items to evolve Pokémon twice **0/2**; one task completed | 7–8 |
-| Evolutions | Precious Paths | **11/12** | Evolve 10 Pokémon **0/10**; spin 5 unvisited PokéStops **0/5**; 15 Ultra Balls ready to claim | 12 |
+| Daily | A Ripple in Time | **6/8** | Visit PokéStops 7 days in a row **4/7** in screenshot; use items to evolve Pokémon twice **0/2**, user-confirmed Dec 25; one task completed | 7–8 |
+| Evolutions | Precious Paths | **11/12** | Evolve 10 Pokémon **0/10**, user-confirmed Dec 25; spin 5 unvisited PokéStops **0/5** and 15 Ultra Balls ready to claim in screenshot | 12 |
 | Routine | A Paldean Adventure | **4/5** | Catch Pokémon **339/400**; earn buddy Candies **8/40**; evolve Floragato; visit PokéStops on **5/14** different days; a 5-item reward ready to claim | 5 |
 | Routine | Pressure Rising | **6/6** | Earn Candies exploring with Volcanion as buddy **1/2**; two tasks completed | None |
 | Boss | Misunderstood Mischief | **15/16** | Defeat Team GO Rocket Boss; two tasks done | 16 |
@@ -55,7 +55,7 @@
 - **Stage completion:** 1 Star Piece; 15 Pinap Berries; 1 Up-Grade.
 ### 6/8 — CURRENT
 - Visit PokéStops 7 days in a row -> 3,500 XP (**4/7**)
-- Use items to evolve Pokémon 2 times -> 3,500 XP (**0/2**)
+- Use items to evolve Pokémon 2 times -> 3,500 XP (**0/2**, user-confirmed December 25)
 - One additional task is shown completed; the guide lists using 25 Pinap Berries, but the screenshot hides the completed task's identity.
 - **Stage completion:** 3,500 Stardust; 1 Dragon Scale; 5 Silver Pinap Berries.
 ### 7/8 — UPCOMING
@@ -290,7 +290,7 @@
 ### 11/12 — CURRENT
 - Spin 5 PokéStops you haven't visited before -> 999 Stardust (**0/5**)
 - 15 Ultra Balls ready to claim; the guide identifies the completed task as catching 30 Pokémon, but its wording is hidden in the screenshot.
-- Evolve 10 Pokémon -> 999 XP (**0/10**)
+- Evolve 10 Pokémon -> 999 XP (**0/10**, user-confirmed December 25)
 - **Stage completion:** Bisharp encounter; 999 XP; 999 Stardust.
 ### 12/12 — UPCOMING
 - Win 3 raids -> 9 Rare Candies
@@ -450,10 +450,13 @@ Progress and remaining time may have changed; the capture dates are unknown.
 
 ### Field Research and bonus task — IMG_7249
 
-- **Three separate event tasks:** "Power up Pokémon 15 times", each **0/15**
-  and showing **25 Glalie Mega Energy**. If all three remain active, the same
-  15 power-ups can potentially advance all three; check every counter and claim
-  each reward. All three completions would yield 75 energy, not 75 per task.
+- **Three separate event tasks:** "Power up Pokémon 15 times", each showing
+  **25 Glalie Mega Energy**. On December 25 the user confirmed all three were
+  active at 0/15, then completed one Gigantamax Machamp power-up and confirmed
+  all three advanced to **1/15**. The user subsequently confirmed completing
+  the remaining 14 power-ups and that all three tasks were completed and
+  rewards claimed. The pictured rewards were 25 Glalie Mega Energy each, or
+  75 total; the current energy balance has not been reported.
 - **Bonus:** "Make 5 Nice Throws", **0/5**, for 10 Poké Balls.
 - The task cards show no expiry. The [official Winter Holiday announcement](https://pokemongo.com/news/winter-holiday-2026?hl=en)
   dates the event to December 22, 10 a.m. through December 28, 8 p.m. local time;
@@ -502,6 +505,7 @@ alternative specimen is explicitly selected; release is not transfer approval.
 | Let's GO, Meltan 7/9, upcoming | Drowzee 951 CP 15/13/12 is an existing research hold | Drowzee Candy amount unverified; release after the stage 7 evolution is confirmed or an alternative is chosen. |
 | Let's GO, Meltan 7/9, upcoming | Scyther 2134 CP 15/7/5 is an existing research hold; another Scyther exists | Verify eligible evolution, Candy and any item requirements; release after the stage 7 evolution is confirmed or an alternative is chosen. |
 | A Ripple in Time 6/8 | Two item-based evolutions; exact candidates not selected | Verify eligible specimens, items, Candy and move timing before selection. They may also count for Precious Paths 11/12 while both are active; confirm counters. A Scyther evolved before Meltan 7/9 unlocks cannot also satisfy that later task. |
+| Precious Paths 11/12 | Temporary comparison holds: Alolan Rattata 361 CP 11/11/6; Shadow Zubat 213 CP 7/6/12; Vanillite 511 CP 13/0/12 and 420 CP 14/13/6; Scorbunny 581 CP 10/10/11; Fletchling 10 CP 12/11/10; Machop 295 CP 9/9/5 | These are possible first-stage evolutions, not selected investments. Compare balances, alternatives and other family Candy needs; release each for transfer review once alternative evolutions are chosen or the task is confirmed complete. Recent review also identified Pikipek 110 CP, standard Kanto Grimer 57 CP, and Shadow Timburr 258 CP as possible evolution alternatives; they are not yet reserved. A release is not a transfer. |
 
 Meltan's Ditto, Cubone and fossil-stage objectives require new catches after
 the relevant task unlocks; stored specimens alone do not satisfy them. Do not
