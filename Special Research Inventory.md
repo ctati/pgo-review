@@ -1,28 +1,40 @@
 # Pokémon GO Special Research Inventory
 
-**Snapshot basis:** Eleven screenshots received December 25, 2026; capture dates are not independently confirmed. Hooves of a Hero completion was reported directly by the user on December 25.
+**Snapshot basis:** Research screenshots received December 25 and 26, 2026;
+capture dates are not independently confirmed. Eight newer images were supplied
+December 26. Hooves of a Hero completion was reported directly by the user on
+December 25.
 
 **Research verification:** External published task guides reviewed December 18, 2026.  
-**Scope:** Nine tracked Special Research projects and the visible Field and Timed Research; other active research may exist. Guide-sourced future stages are distinguished from confirmed progress.
+**Scope:** Nine tracked Special Research projects, including seven active and
+two completed, plus visible Field and Timed Research. On December 26 the user
+confirmed there are no other active Special Research projects. Guide-sourced
+future stages are distinguished from confirmed progress.
 **Status legend:** **CURRENT** = shown in the latest relevant screenshot; **COMPLETED EARLIER** = passed based on stage progression, with individual tasks not necessarily reverified; **UPCOMING** = published guide, locked in the screenshot; **FINAL CURRENT** = last stage shown; **COMPLETED** = user-confirmed completion. This is **not live game synchronization**.
 
 **Reward notation:** `Task -> reward`; `Stage completion -> rewards`. A Pokémon name followed by “encounter” means a catch encounter, not a guaranteed particular IV or shiny.
+
+**December 26 update:** The user reports collecting research task rewards except
+for a few ball and berry rewards while the item bag is full. The newer images
+show 15 Ultra Balls and a five-item reward still ready to claim. The five-item
+reward's identity is not directly confirmed; a guide identifies it as Mysterious
+Components. Item screenshot timing relative to reward claims remains unknown.
 
 ## Master tracker (screenshot-derived state; user updates noted)
 
 | Priority | Project | Current | Remaining visible objective | Subsequent stages |
 |---|---|---|---|---|
-| Daily | A Ripple in Time | **6/8** | Visit PokéStops 7 days in a row **4/7** in screenshot; use items to evolve Pokémon twice **0/2**, user-confirmed Dec 25; one task completed | 7–8 |
-| Evolutions | Precious Paths | **11/12** | Evolve 10 Pokémon **0/10**, user-confirmed Dec 25; spin 5 unvisited PokéStops **0/5** and 15 Ultra Balls ready to claim in screenshot | 12 |
-| Routine | A Paldean Adventure | **4/5** | Catch Pokémon **339/400**; earn buddy Candies **8/40**; evolve Floragato; visit PokéStops on **5/14** different days; a 5-item reward ready to claim | 5 |
-| Routine | Pressure Rising | **6/6** | Earn Candies exploring with Volcanion as buddy **1/2**; two tasks completed | None |
+| Daily | A Ripple in Time | **6/8** | Visit PokéStops 7 days in a row **6/7**, user confirmed; item evolutions **2/2 complete**; one other task completed | 7–8 |
+| Raids and Routes | Precious Paths | **12/12** | User confirms stage 11 complete and obtained Bisharp; guide lists three raids, three Max Battles and three Routes for stage 12, with in-game wording and counters unverified | Final |
+| Routine | A Paldean Adventure | **4/5** | Catch Pokémon **complete**, user confirmed; earn buddy Candies **9/40** and visit PokéStops on **6/14** different days last pictured; five-item reward ready to claim; Floragato evolution confirmed complete | 5 |
+| Completed | Pressure Rising | **Complete** | User reports the project is complete on Dec 26; final reward claim not separately confirmed | None |
 | Boss | Misunderstood Mischief | **15/16** | Defeat Team GO Rocket Boss; two tasks done | 16 |
 | Appraise first | A Mythical Discovery | **6/8** | Evolve Magikarp; two tasks done | 7–8 |
 | Completed | Hooves of a Hero | **Complete** | User confirmed project completion on Dec 25 | None |
 | Opportunistic | Let's GO, Meltan | **3/9** | Catch Ditto; two tasks done | 4–9 |
-| Group play | Welcome Party | **1/4** | Ten Party Challenges **0/10**; ten Normal-type catches in party **0/10** | 2–4 |
+| Group play | Welcome Party | **1/4** | Ten Party Challenges **0/10**; ten Normal-type catches in party **0/10**; user reports no progress on Dec 26 | 2–4 |
 
-> Eight project states are transcribed from the screenshots received December 25. Future-stage tasks and named encounters are externally sourced unless visible in-game. A completion banner verifies a count of completed tasks, not necessarily their identities. Verify disputed rewards against the in-game display.
+> Six project states were refreshed from screenshots received December 26; other project states remain older snapshots. Future-stage tasks and named encounters are externally sourced unless visible in-game. A completion banner verifies a count of completed tasks, not necessarily their identities. Verify disputed rewards against the in-game display.
 
 ## 1. A Ripple in Time (Celebi) — CURRENT 6/8
 
@@ -54,8 +66,8 @@
 - Trade a Pokémon -> 3,000 XP
 - **Stage completion:** 1 Star Piece; 15 Pinap Berries; 1 Up-Grade.
 ### 6/8 — CURRENT
-- Visit PokéStops 7 days in a row -> 3,500 XP (**4/7**)
-- Use items to evolve Pokémon 2 times -> 3,500 XP (**0/2**, user-confirmed December 25)
+- Visit PokéStops 7 days in a row -> 3,500 XP (**6/7**, user confirmed December 26)
+- Use items to evolve Pokémon 2 times -> 3,500 XP (**2/2 complete**, user confirmed December 26; reward claim unconfirmed)
 - One additional task is shown completed; the guide lists using 25 Pinap Berries, but the screenshot hides the completed task's identity.
 - **Stage completion:** 3,500 Stardust; 1 Dragon Scale; 5 Silver Pinap Berries.
 ### 7/8 — UPCOMING
@@ -98,8 +110,7 @@
 - **Stage completion:** 1 Premium Raid Pass; 1 Lucky Egg; 15 Revives.
 ### 6/8 — CURRENT
 - Evolve a Magikarp -> 3,000 XP (**not complete in screenshot**)
-- Battle in 10 raids -> 3,000 XP (**completed in snapshot**)
-- Reach level 25 -> 3,000 XP (**completed in snapshot**)
+- Two other tasks are shown completed; the guide lists Battle in 10 raids and Reach level 25, but their identities are hidden in the screenshot.
 - **Stage completion:** **3,000 Stardust**; 3 Incense; 5 Rare Candies, as pictured. The older guide transcription listed 6,000 Stardust.
 ### 7/8 — UPCOMING
 - Use 50 Berries to help catch Pokémon -> 3,500 XP
@@ -110,7 +121,7 @@
 - Claim reward three times -> 4,000 XP each
 - **Stage completion:** 10,000 Stardust; 1 Super Incubator; 20 Mew Candy.
 
-**Save-before-evolve checkpoint:** The Pokemon snapshot lists standard Magikarp CP 162 (15/15/12) and Dynamax Magikarp CP 153 (15/13/13). Reconcile holdings, available Candy, and intended specimen before spending 400 Magikarp Candy.
+**Save-before-evolve checkpoint:** The Pokemon snapshot lists standard Magikarp CP 162 (15/15/12) and Dynamax Magikarp CP 153 (15/13/13). User reports 256 Magikarp Candy on December 26, 144 short of 400. Reconcile holdings and intended specimen before spending; no Rare Candy allocation is approved.
 
 ## 3. Let's GO, Meltan — CURRENT 3/9
 
@@ -128,9 +139,8 @@
 - **Stage completion:** 2 Lucky Eggs; 2,000 Stardust; 1 Fast TM.
 ### 3/9 — CURRENT
 - Catch a Ditto -> 1,500 XP (**incomplete**)
-- Win 2 Gym battles -> 1,500 XP (**completed in snapshot**)
-- Battle in 2 raids -> 1,500 XP (**completed in snapshot**)
-- **Stage completion:** 10 Great Balls; 3 Incense; 3 Star Pieces as pictured. The older guide transcription listed 3 Max Revives.
+- Two other tasks are shown completed; the guide lists Win 2 Gym battles and Battle in 2 raids, but their identities are hidden in the screenshot.
+- **Stage completion:** 10 Great Balls; 3 Incense; 3 Max Revives, as pictured in IMG_7269. The earlier Star Piece transcription was incorrect.
 ### 4/9 — UPCOMING
 - Catch 5 Steel-type Pokémon -> 2,000 XP
 - Catch 5 Electric-type Pokémon -> 2,000 XP
@@ -223,15 +233,14 @@
 - Claim reward -> 720 Stardust
 - **Stage completion:** 720 XP.
 ### 15/16 — CURRENT
-- Defeat 5 Team GO Rocket Grunts -> 1 Rocket Radar (**completed in snapshot**)
-- Defeat a Team GO Rocket Leader 3 times -> 1 Super Rocket Radar (**completed in snapshot**)
+- Two other tasks are shown completed; the guide lists defeating 5 Team GO Rocket Grunts and defeating a Team GO Rocket Leader 3 times, but their identities are hidden in the screenshot.
 - Defeat Team GO Rocket Boss -> 1 Lucky Egg (**incomplete**)
 - **Stage completion:** Absol encounter; 2 Golden Razz Berries; 40 Houndoom Mega Energy.
 ### 16/16 — UPCOMING
 - Claim reward three times -> 2,000 XP each
 - **Stage completion:** Dusknoir encounter; 20 Hoopa Candy; 1 Star Piece.
 
-## 5. Precious Paths — CURRENT 11/12
+## 5. Precious Paths — FINAL CURRENT 12/12
 
 **Primary guide:** https://pokemon-go.name/en/precious-paths-special-research/  
 **Cross-check:** https://www.serebii.net/pokemongo/specialresearch/preciouspaths.shtml
@@ -287,12 +296,14 @@
 - Take 5 buddy snapshots -> 999 XP
 - Play with buddy on 5 different days -> 999 Stardust
 - **Stage completion:** 1 Poffin; 999 XP; 999 Stardust.
-### 11/12 — CURRENT
-- Spin 5 PokéStops you haven't visited before -> 999 Stardust (**0/5**)
-- 15 Ultra Balls ready to claim; the guide identifies the completed task as catching 30 Pokémon, but its wording is hidden in the screenshot.
-- Evolve 10 Pokémon -> 999 XP (**0/10**, user-confirmed December 25)
-- **Stage completion:** Bisharp encounter; 999 XP; 999 Stardust.
-### 12/12 — UPCOMING
+### 11/12 — COMPLETED
+- Spin 5 PokéStops you haven't visited before -> 999 Stardust (**stage complete**, user confirmed December 26)
+- 15 Ultra Balls were ready in IMG_7270. The guide identifies the completed task as catching 30 Pokémon, but its wording was hidden; individual claim timing is unreported.
+- Evolve 10 Pokémon -> 999 XP (**complete**, user confirmed December 26)
+- **Stage completion:** Bisharp encounter; 999 XP; 999 Stardust. User confirms obtaining Bisharp 1202 CP 13/13/15; individual XP and Stardust claims are not separately reported.
+### 12/12 — FINAL CURRENT
+Guide-sourced tasks and rewards below; in-game wording and counters have not
+been confirmed. Do not count earlier actions without verification.
 - Win 3 raids -> 9 Rare Candies
 - Win 3 Max Battles -> 9 Rare Candies
 - Follow 3 Routes -> 9 Rare Candies
@@ -318,12 +329,34 @@
 - Earn a buddy heart on 7 different days -> 3,000 Stardust (**complete**)
 - **Stage completion:** Lechonk encounter; 900 XP.
 ### 4/5 — CURRENT
-- A 5-item reward is ready to claim; the guide identifies the hidden task as exploring 30 km and its reward as 5 Mysterious Components. The screenshot does not show the task wording or item name.
-- Catch 400 Pokémon -> 25 Great Balls (**339/400**)
-- Earn 40 Candies walking with your buddy -> 9 Golden Razz Berries (**8/40**)
-- Evolve a Floragato -> 2,000 XP (**incomplete**)
-- Visit PokéStops on 14 different days -> 6,000 Stardust (**5/14**)
-- **Stage completion:** Pawmi encounter; 900 XP.
+- A 5-item reward is ready to claim in IMG_7271; the guide identifies the hidden task as exploring 30 km and its reward as 5 Mysterious Components. The screenshot does not show the task wording or item name.
+- Catch 400 Pokémon -> 25 Great Balls (**complete**, user confirmed December 26; reward claim unreported)
+- Earn 40 Candies walking with your buddy -> 9 Golden Razz Berries (**9/40**, IMG_7271)
+- Evolve a Floragato -> 2,000 XP (**completed**, user confirmed December 26; reward claim unconfirmed)
+- Visit PokéStops on 14 different days -> 6,000 Stardust (**6/14**, IMG_7271)
+- **Stage completion:** Pawmi encounter and 900 XP, according to [Polygon's
+  guide](https://www.polygon.com/pokemon-go-guide/23859369/a-paldean-adventure-quest-choose-a-path-which-fuecoco-sprigatito-quaxly-special-research/);
+  the screenshot shows an encounter but not its species.
+
+**Evolution completed:** User evolved Sprigatito 557 CP 10/15/15 through
+Floragato to Meowscarada 1581 CP, confirmed the task complete, and reported
+8 Sprigatito Candy before the subsequent transfers. It knows Leafage and Grass
+Knot. User confirmed Precious Paths evolution progress reached 4/10 after
+the subsequent Porygon and Onix evolutions.
+
+[Official Sprigatito Community Day details](https://pokemongo.com/news/communityday-january-2025-sprigatito)
+identify Frenzy Plant as an event move obtained on the final evolution.
+[GO Hub](https://db.pokemongohub.net/pokemon/908) recommends it for Grass
+raids. No current Frenzy Plant evolution window was found in the
+[Winter Holiday announcement](https://pokemongo.com/en/news/winter-holiday-2026);
+future availability is unconfirmed. The evolved specimen does not have Frenzy
+Plant; no Elite TM use is planned. Stage 5 task progress should not be assumed
+to count before that stage unlocks.
+
+Walking any buddy can advance the buddy-Candy task. Magikarp was previously
+recorded as the buddy, needs 1 km per Candy at base distance, and its Candy
+also supports A Mythical Discovery. Verify the current buddy and counter;
+no buddy switch or Poffin use is assumed.
 ### 5/5 — UPCOMING
 - Explore 80 km -> 25 Ultra Balls
 - Catch 100 different Pokémon species -> 2 Rocket Radars
@@ -356,7 +389,7 @@
 
 **Remaining party challenges:** 10 + 30 + 30 + 30 = 100 (based on snapshot).
 
-## 8. Pressure Rising (Volcanion) — FINAL CURRENT 6/6
+## 8. Pressure Rising (Volcanion) — COMPLETED
 
 **Guides:** https://www.polygon.com/pokemon-go-pressure-rising-volcanion-special-research-quest-steps/ and https://www.serebii.net/pokemongo/specialresearch/pressurerising.shtml
 
@@ -385,10 +418,12 @@
 - Hatch 3 Eggs -> 1 Incense
 - Evolve 6 Pokémon -> 3 Golden Razz Berries
 - **Stage completion:** Volcanion encounter (or 25 Volcanion Candy if already obtained); 25 Volcanion Candy; Volcanion stickers. Guides disagree on sticker quantity; Polygon lists five.
-### 6/6 — FINAL CURRENT
-- Earn 2 Candies exploring with Volcanion as your buddy -> 2,025 Stardust (**1/2**)
+### 6/6 — COMPLETED
+- Earn 2 Candies exploring with Volcanion as your buddy -> 2,025 Stardust (**1/2 in earlier screenshot; user reports the project complete December 26**)
 - Two other tasks are shown completed. The guide identifies them as catching Pokémon on 7 different days and sending a Gift; the screenshot hides their individual identities.
 - **Stage completion:** 1 Rare Candy XL; 5 Volcanion Candy XL; 2,025 XP.
+- The user reports the project is complete; the stage reward claim and resource
+  changes were not separately confirmed.
 
 ## 9. Hooves of a Hero (Keldeo) — COMPLETED
 
@@ -445,8 +480,39 @@ not confirmed; do not infer them from project completion.
 
 ## Field and Timed Research
 
-The following are only the tasks visible in screenshots received December 25.
-Progress and remaining time may have changed; the capture dates are unknown.
+These are only tasks visible in the supplied screenshots. Progress and remaining
+time may have changed; screenshot capture dates are not independently verified.
+
+### Current Field Research and bonus task — IMG_7265
+
+- Event: **Power up Pokemon 15 times**, **0/15** -> 25 Glalie Mega Energy.
+  The user previously confirmed completing and claiming three such tasks.
+  This screenshot shows an unfinished one; whether it is a later task or an
+  earlier snapshot is not independently established.
+- Event: **Spin 10 PokeStops or Gyms**, **4/10** -> Pokemon encounter; species
+  not shown.
+- Field: **Catch 10 Normal-type Pokemon**, **2/10** -> 10 Mega Energy; species
+  on the small icon is not confirmed. [PoryPro](https://pory.pro/quests/catch-10-normal-type-pokemon)
+  lists Pidgeot Mega Energy for this task, but the specific reward needs
+  in-game confirmation.
+- Bonus: **Power up Pokemon 3 times**, **0/3** -> 3 Ultra Balls. Compare it
+  with the 15-power-up task before any spending; no budget is approved.
+- Neither the screenshot nor the event end establishes an expiry for these
+  Field Research tasks. The previous Nice Throws bonus task is not shown;
+  its completion or deletion is unconfirmed.
+
+### Chingling Hatch Day Timed Research — IMG_7266
+
+- **Hatch an Egg** -> 1 Egg Incubator; stage reward **2,026 XP**.
+- Screenshot shows **4 hours 14 minutes remaining** at a device time of 12:45;
+  no hatch or reward claim is confirmed. Earlier the user reported two Eggs in
+  incubators, but their remaining distances and current status are unknown.
+- [Official event announcement](https://pokemongo.com/en/news/chingling-hatch-day-2026)
+  says complete tasks and claim rewards by **December 26, 2026, 5 p.m. local
+  time** (Eastern for the user's region). The event's half-distance bonus does
+  not stack with other event or GO Pass bonuses.
+- The deadline has passed; whether the task and rewards were completed in time
+  remains unknown.
 
 ### Field Research and bonus task — IMG_7249
 
@@ -457,7 +523,8 @@ Progress and remaining time may have changed; the capture dates are unknown.
   the remaining 14 power-ups and that all three tasks were completed and
   rewards claimed. The pictured rewards were 25 Glalie Mega Energy each, or
   75 total; the current energy balance has not been reported.
-- **Bonus:** "Make 5 Nice Throws", **0/5**, for 10 Poké Balls.
+- The previous screenshot showed bonus "Make 5 Nice Throws", **0/5**, for 10
+  Poke Balls; it is not shown in the newer screenshot, with outcome unconfirmed.
 - The task cards show no expiry. The [official Winter Holiday announcement](https://pokemongo.com/news/winter-holiday-2026?hl=en)
   dates the event to December 22, 10 a.m. through December 28, 8 p.m. local time;
   that is not evidence that already-held Field Research expires then.
@@ -483,10 +550,8 @@ Progress and remaining time may have changed; the capture dates are unknown.
 
 ### Holiday Gift Timed Research — user update
 
-- The user reports all research tasks complete, with the reward still to claim.
-- The reward contents and deadline have not been confirmed. Check the in-game
-  timer and reward requirements promptly; do not mark the reward claimed until
-  the user confirms it.
+- The user confirms on December 26 that all Holiday Gift rewards were collected.
+  Reward contents and the timing of the claims were not reported.
 
 ## Research reservations
 
@@ -498,14 +563,14 @@ alternative specimen is explicitly selected; release is not transfer approval.
 
 | Project / stage | Specimen or selection | Resources and release condition |
 |---|---|---|
-| A Mythical Discovery 6/8 | Choose one of standard Magikarp 162 CP 15/15/12 or Dynamax Magikarp 153 CP 15/13/13, subject to reconciliation and battle comparison | 400 Magikarp Candy for one evolution; current count unknown. Hold selection and resources until the task is confirmed complete or an alternative is chosen. |
-| A Paldean Adventure 4/5 | Floragato not found in the prior inventory; Sprigatito 557 CP 10/15/15 is a potential precursor, not a confirmed choice | Verify current holdings, appraisals, Candy, evolution costs and exclusive-move timing; hold a suitable Floragato or precursor until task completion. |
+| A Mythical Discovery 6/8 | Choose one of standard Magikarp 162 CP 15/15/12 or Dynamax Magikarp 153 CP 15/13/13, subject to reconciliation and battle comparison | 400 Magikarp Candy for one evolution; user reports 256, 144 short. Hold selection and resources until the task is confirmed complete or an alternative is chosen. No Rare Candy allocation approved. |
+| A Paldean Adventure 4/5 | Released: Sprigatito 557 CP 10/15/15 evolved to Meowscarada 1581; the task is confirmed complete. | The specimen and Candy are no longer reserved for this task; user reported 8 Candy before two later family transfers. |
 | Let's GO, Meltan 5/9, upcoming | Grimer 243 CP 2/14/15 is a candidate; select after reconciliation | Grimer Candy amount and eligible form unverified; release after the stage 5 evolution is confirmed or an alternative is chosen. |
 | Let's GO, Meltan 6/9, upcoming | Magnemite 1135 CP 15/15/9 is a candidate; select after reconciliation | Magnemite Candy amount unverified; release after the stage 6 evolution is confirmed or an alternative is chosen. |
 | Let's GO, Meltan 7/9, upcoming | Drowzee 951 CP 15/13/12 is an existing research hold | Drowzee Candy amount unverified; release after the stage 7 evolution is confirmed or an alternative is chosen. |
 | Let's GO, Meltan 7/9, upcoming | Scyther 2134 CP 15/7/5 is an existing research hold; another Scyther exists | Verify eligible evolution, Candy and any item requirements; release after the stage 7 evolution is confirmed or an alternative is chosen. |
-| A Ripple in Time 6/8 | Two item-based evolutions; exact candidates not selected | Verify eligible specimens, items, Candy and move timing before selection. They may also count for Precious Paths 11/12 while both are active; confirm counters. A Scyther evolved before Meltan 7/9 unlocks cannot also satisfy that later task. |
-| Precious Paths 11/12 | Temporary comparison holds: Alolan Rattata 361 CP 11/11/6; Shadow Zubat 213 CP 7/6/12; Vanillite 511 CP 13/0/12 and 420 CP 14/13/6; Scorbunny 581 CP 10/10/11; Fletchling 10 CP 12/11/10; Machop 295 CP 9/9/5 | These are possible first-stage evolutions, not selected investments. Compare balances, alternatives and other family Candy needs; release each for transfer review once alternative evolutions are chosen or the task is confirmed complete. Recent review also identified Pikipek 110 CP, standard Kanto Grimer 57 CP, and Shadow Timburr 258 CP as possible evolution alternatives; they are not yet reserved. A release is not a transfer. |
+| A Ripple in Time 6/8 | Released: Porygon 1111 CP evolved to Porygon2 1758 CP, and Onix 471 CP evolved to Steelix 1033 CP. User confirms the item-evolution task complete. Costume Tangela 943 and standard Tangela 221 remain comparison holds. | User reports 190 Porygon Candy, 35 Onix Candy, three Upgrades and three Metal Coats remaining. Preserve Scyther and resources for Meltan 7/9; an earlier evolution cannot satisfy that later task. |
+| Precious Paths 11/12 | Released after task completion and confirmed transferred: Shadow Zubat 213 CP 7/6/12; Vanillite 511 CP 13/0/12 and 420 CP 14/13/6; Scorbunny 581 CP 10/10/11; and Fletchling 10 CP 12/11/10. Alolan Rattata 361 CP 11/11/6 and Machop 295 CP were released after earlier alternatives and also confirmed transferred. | User confirms the evolve-10 task complete. No specimen remains reserved for that task. Other research reservations remain separate. |
 
 Meltan's Ditto, Cubone and fossil-stage objectives require new catches after
 the relevant task unlocks; stored specimens alone do not satisfy them. Do not
@@ -514,15 +579,16 @@ reserve stored fossils as if they satisfy those catch tasks.
 ## Coordinated action queue
 
 The persistent, prioritized queue is in `Recommended Actions.md`. The immediate
-research focus is the Ripple PokéStop streak, a remaining Volcanion buddy Candy,
-and compatible item evolutions while both Ripple 6/8 and Precious Paths 11/12
-are active. Confirm actual in-game progress rather than assuming cross-credit.
+research focus includes the Ripple PokéStop streak and Precious Paths
+evolutions. Chingling Hatch Day's deadline has passed; completion is unknown.
+Pressure Rising is user-reported complete.
+Confirm actual in-game progress rather than assuming cross-credit.
 
 ## Verification / discrepancy register
 
 | Topic | Confidence / note |
 |---|---|
-| Current stage and counters | Eleven screenshots received 2026-12-25; capture dates not independently verified. Hooves of a Hero completion reported by user. |
+| Current stage and counters | Eight newer screenshots received 2026-12-26 refresh six Special Research projects and current Field/Timed tasks; capture dates not independently verified. Other projects retain older snapshots. |
 | Previously completed stages | Inferred from current stage progression, not independently screenshot-verified |
 | Locked future task lists | External guides; verify when stages unlock |
 | Precious Paths 9/12 “Open Gifts” quantity | Published guides disagree (2 vs. 20); screenshot confirms 20 Razz Berries ready to claim, not the requirement text |
@@ -530,15 +596,16 @@ are active. Confirm actual in-game progress rather than assuming cross-credit.
 | Pressure Rising 5/6 stickers | Published guides differ in sticker count |
 | Welcome Party Raichu / Marowak forms | Source specificity differs; check in-game encounter |
 | Paldean branch | Sprigatito branch confirmed by visible "Evolve a Floragato" task |
-| Magikarp cost | Need current Candy balance, inventory and game confirmation before action. Hooves of a Hero is complete; do not infer Keldeo resources spent. |
-| Field task expiry and Timed Research | Field cards show no expiry. GO Battle League timer is relative to an unknown capture time; Holiday Gift's reward contents and deadline are unconfirmed. |
+| Magikarp cost | User reports 256 Candy, 144 short of 400; reconcile specimen and balance before action. Hooves of a Hero is complete; do not infer Keldeo resources spent. |
+| Field task expiry and Timed Research | Field cards show no expiry. GO Battle League timer is relative to an unknown capture time. Holiday Gift rewards are user-confirmed collected; contents and timing not reported. |
 | A Mythical Discovery 6/8 stage reward | Screenshot shows 3,000 Stardust; earlier transcription listed 6,000. |
-| Let's GO, Meltan 3/9 stage reward | Screenshot shows 3 Star Pieces; earlier transcription listed 3 Max Revives. |
+| Let's GO, Meltan 3/9 stage reward | IMG_7269 shows 3 Max Revives; earlier transcription incorrectly said 3 Star Pieces. |
 | Ripple 6/8, Pressure Rising 6/6 completed tasks | Completion counts visible; individual completed task names are hidden and associated guide entries are not independently confirmed. |
 
 ## Source register
 
 **User-owned snapshot**
+- Eight screenshots received 2026-12-26: IMG_7265 Field/bonus research, IMG_7266 Chingling Timed Research, IMG_7267 Ripple, IMG_7268 Mythical Discovery, IMG_7269 Meltan, IMG_7270 Precious Paths, IMG_7271 Paldean Adventure, IMG_7272 Misunderstood Mischief. Capture dates not independently confirmed.
 - On 2026-12-25, the user reported Holiday Gift Timed Research tasks complete and its reward not yet claimed.
 - Three additional screenshots received 2026-12-25: IMG_7249 Field/bonus tasks, IMG_7250 and IMG_7251 GO Battle League Timed Research. User confirmed Hooves of a Hero is completed.
 - Eight screenshots received 2026-12-25: IMG_7252 Ripple, IMG_7253 Mythical Discovery, IMG_7254 Meltan, IMG_7255 Precious Paths, IMG_7256 Paldean Adventure, IMG_7257 Pressure Rising, IMG_7258 Misunderstood Mischief, IMG_7259 Welcome Party. Capture dates not independently confirmed.
@@ -555,10 +622,114 @@ are active. Confirm actual in-game progress rather than assuming cross-credit.
 - Pressure Rising — https://www.polygon.com/pokemon-go-pressure-rising-volcanion-special-research-quest-steps/ ; https://www.serebii.net/pokemongo/specialresearch/pressurerising.shtml
 - Hooves of a Hero — https://pokemongo.fandom.com/wiki/Hooves_of_a_Hero ; https://bulbapedia.bulbagarden.net/wiki/Special_Research/Hooves_of_a_Hero
 - Winter Holiday — https://pokemongo.com/news/winter-holiday-2026?hl=en ; https://www.serebii.net/pokemongo/events/winterholiday2026.shtml
+- Chingling Hatch Day — https://pokemongo.com/en/news/chingling-hatch-day-2026
 - GO Battle League Timed Research — https://www.dexerto.com/pokemon/pokemon-go-battle-timed-research-1921630/
 
 ## Update log
 
+- **2026-12-26:** User reports Pressure Rising complete, Welcome Party unchanged
+  and all Holiday Gift rewards collected. User reports 214 Porygon, 84 Onix and
+  256 Magikarp Candy, and confirms Porygon2 and Steelix are unregistered. No
+  evolution, reward contents or new resource spending inferred.
+- **2026-12-26:** User confirms the seven tracked active Special Research
+  projects are the only active Special Research. Assessed the Sprigatito
+  evolution timing and a possible Magikarp buddy option; no action confirmed.
+- **2026-12-26:** User reconfirmed 131 Sprigatito Candy and requested the
+  consequences of waiting and the stage and final rewards. Evolution remains
+  undecided; no approval or in-game action was reported.
+- **2026-12-26:** User said they are proceeding with evolving Sprigatito 557
+  to its final stage. Both evolutions are approved; completion is not confirmed.
+- **2026-12-26:** User confirmed both evolutions and the Floragato task complete:
+  Meowscarada 1581 CP knows Leafage and Grass Knot; 8 Sprigatito Candy remain.
+  Task reward claim and Precious Paths evolution counter are unconfirmed.
+- **2026-12-26:** User confirmed Precious Paths evolution progress at 2/10 and
+  transfers of Sprigatito 409 CP 10/10/15 and Meowscarada 843 CP 15/11/0.
+- **2026-12-26:** User selected Porygon 1111 CP and Onix 471 CP for Ripple's
+  item evolutions and said they have not yet spun a PokéStop today. Neither
+  evolution or any updated streak counter has been confirmed.
+- **2026-12-26:** User confirmed Porygon2 1758 CP and Steelix 1033 CP,
+  Ripple item evolutions complete, the PokéStop streak at 5/7 and Precious
+  Paths evolutions at 4/10. Remaining balances: 190 Porygon Candy, 35 Onix
+  Candy, three Upgrades and three Metal Coats. The item's task reward claim
+  and whether today's PokéStop spin has occurred were not reported.
+- **2026-12-26:** For the six remaining Precious Paths evolutions, the user
+  prefers useful Pokédex evolutions before reassessing the seven comparison
+  holds. No additional evolution, Candy spending or transfer is approved.
+- **2026-12-26:** User reports 19 Rolycoly, 38 Fidough, 20 Cubchoo, 36 Flittle
+  and 93 Darumaka Candy. Galarian Darumaka's 50-Candy evolution is affordable;
+  the other listed next evolutions remain short. No action is approved.
+- **2026-12-26:** User approved evolving Galarian Darumaka 1103 CP for 50
+  Candy; completion is unconfirmed. User reports 97 female and 58 male Nidoran
+  Candy and confirms Porygon-Z unregistered; neither evolution is approved.
+- **2026-12-26:** User confirmed Galarian Darumaka evolved to Darmanitan
+  2401 CP, and chose to wait on Porygon-Z for a possible Tri Attack event.
+  Precious Paths' updated counter and Darumaka Candy balance were not reported.
+  Released Machop 295 CP from the research hold for transfer review; no transfer
+  is approved or confirmed.
+- **2026-12-26:** User confirmed Precious Paths at 5/10, transferring Machop
+  295 CP, and Nidorina registered. Darmanitan 2401 knows Tackle and Superpower;
+  44 Darumaka Candy remain.
+- **2026-12-26:** User chose to wait on female Nidoran's first evolution and
+  reports 31 Sneasel Candy. Neither evolution is approved.
+- **2026-12-26:** User confirms Glaceon unregistered and reports 173 Eevee and
+  272 Drilbur Candy. They chose to wait on Glaceon and report no Max move
+  upgrades on either Dynamax Eevee. Drilbur 1081 previews as Excadrill 2564;
+  the user approved its evolution with a 50-Drilbur-Candy budget, but has not
+  confirmed completing it. No TM or other spending is approved.
+- **2026-12-26:** User confirms Drilbur 1081 evolved to Excadrill 2564, with
+  Mud-Slap and Earthquake. Precious Paths 6/10 and 222 Drilbur Candy are
+  projections, not reported counters. Released Alolan Rattata 361 from its
+  temporary comparison hold for transfer review; no transfer is approved.
+- **2026-12-26:** User confirms Precious Paths at 6/10 and approves transferring
+  Alolan Rattata 361 CP 11/11/6; transfer completion is not yet confirmed.
+- **2026-12-26:** User reports Doublade, Aegislash and Abomasnow unregistered,
+  confirms the new Darumaka are Galarian and Diglett is Alolan, and says the
+  approved Rattata transfer has not been performed. No new spending approved.
+- **2026-12-26:** User confirms Alolan Dugtrio registered and Vanilluxe
+  unregistered. Perfect Vanillish 682 is a possible 100-Candy research and
+  registration evolution; user reports 117 Vanillite Candy. No evolution is
+  selected or approved.
+- **2026-12-26:** User chose to compare the Pokédex-focused four-evolution
+  route; individual specimens, evolution budgets and actions remain unapproved.
+- **2026-12-26:** User subsequently approved Honedge 775 through Aegislash
+  (125 Candy), Snover 620 to Abomasnow (50 Candy), and perfect Vanillish 682
+  to Vanilluxe (100 Candy). These are four evolutions projected to advance
+  6/10 to 10/10; none is confirmed completed. At that point, the suggested
+  Darumaka specimen and whether it would replace another evolution were unclear.
+- **2026-12-26:** User clarified interest in Dynamax Fire Darumaka 786 as a
+  possible substitution if its Max role is worthwhile. Recommended substituting
+  it for Vanillish; the user instead chose the original approved plan and to
+  wait on Darumaka. No Darumaka evolution or spending is approved, and none
+  of the four approved evolutions is confirmed completed.
+- **2026-12-26:** User confirms Honedge 775 evolved to Doublade 1371, Snover
+  620 to Abomasnow 1267, and perfect Vanillish 682 to Vanilluxe 1209. These
+  three project 9/10 from the last confirmed 6/10; the counter was not reported.
+  Doublade's previously approved evolution previews Aegislash at 865 CP and
+  is not confirmed completed.
+- **2026-12-26:** User confirms Doublade 1371 evolved to Aegislash 865 with
+  Air Slash and Flash Cannon. Four confirmed evolutions project Precious Paths
+  to 10/10 from 6/10; actual counter and reward claim are unreported. Released
+  all five temporary comparison holds for transfer review, not approval;
+  confirm the counter before acting.
+- **2026-12-26:** User confirms the Precious Paths evolve-10 task is complete
+  and approves transferring all five released specimens. No transfer or task
+  reward claim is confirmed.
+- **2026-12-26:** User confirms all five released specimens and the previously
+  approved Alolan Rattata and two costume Delibird were transferred. The
+  evolution task reward claim remains unreported.
+- **2026-12-26:** User confirms Precious Paths stage 11 complete and obtained
+  Bisharp 1202 CP 13/13/15. Stage 12 is reached; its guide-sourced tasks and
+  in-game counters remain unverified.
+- **2026-12-26:** User confirms A Paldean Adventure's catch-400 task complete
+  and all Winter Holiday GO Pass levels completed; reward claims are not
+  separately confirmed. User wrote Ripple's streak is "not 6/7"; clarify the
+  current counter before updating it.
+- **2026-12-26:** User clarifies Ripple's PokéStop streak is **6/7**; no
+  completion or reward claim is inferred.
+- **2026-12-26:** Updated six Special Research projects, new Field/bonus tasks
+  and the Chingling Timed Research from recent images. Corrected Meltan's
+  pictured stage reward to Max Revives. No new in-game completion, reward claim
+  or spending is inferred.
 - **2026-12-25:** Updated eight projects and visible Field/Timed Research from supplied screenshots, recorded reservations and discrepancies, and marked Hooves of a Hero complete based on the user's confirmation. No other in-game actions inferred beyond visible progress and stage advancement.
 - **v1 (2026-12-17):** Nine-project screenshot inventory with explicit placeholders for visually locked stages.
 - **v2 (2026-12-18):** Added complete published stage-by-stage tasks, task rewards and stage rewards; retained screenshot-based progress, branch uncertainties, item discrepancies, planning checkpoints and source links. No task was marked done based on external guides alone.

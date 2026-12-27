@@ -1,6 +1,6 @@
 # Pokemon GO Inventory
 
-Manual holdings ledger, updated December 25, 2026. Entries marked review hold
+Manual holdings ledger, updated December 26, 2026. Entries marked review hold
 are recorded holdings, not final keep decisions. Prior use labels and PvP
 ratings are earlier assessments requiring verification. Counts are not synced
 with the game.
@@ -36,6 +36,7 @@ with the game.
 |Bergmite|746|13/3/13|XXL|Standard|Avalugg / size collection|KEEP confirmed; GL 95.44%, UL 93.35%|
 |Bergmite|326|13/10/6|Standard|Standard|Temporary Great League Avalugg reserve|Final intake batch; user reported no unlisted special attributes and evolution preview 878 CP; 2026-12-25 GO Hub GL #1778, 95.08%, level 17, 1493 CP|
 |Bidoof|502|13/15/14|Favorited|Standard|Normal Collection / Bibarel Base|Added from Batch 4 screenshot; 2021 catch|
+|Bisharp|1202|13/13/15|Precious Paths stage 11 reward|Unverified|Family / raid comparison hold|Compare existing Kingambit 2317 and shiny Kingambit 1974 before evolution or transfer|
 |Blastoise|1395|15/14/12|Reported Clone / Event Raid|Special form unverified|Collection / Mega candidate|Event clone reported; verify visual form in game|
 |Blastoise|1390|13/14/15|Reported Clone / Event Raid|Special form unverified|Collection / Mega candidate|Second event specimen; preserve|
 |Blipbug|88|2/15/14|Standard|Standard|PvP evaluation|CP confirmed 88; evaluate evolved form|
@@ -99,9 +100,9 @@ with the game.
 |Cyndaquil|735|4/14/13|Standard|Standard|Great League / Collection|KEEP; Typhlosion GL 96.97%, UL 98.79%|
 |Cyndaquil|440|2/10/13|Standard|Standard|Typhlosion PvP|Poké Genie GL 98.21%, UL 97.97%|
 |Cyndaquil|386|14/14/14|Standard|Standard|Fire Starter / Typhlosion Base|KEEP; Typhlosion GL 94.25%, UL 96.34%; raid evolution candidate|
-|Darumaka|786|11/11/14|Standard|Dynamax|Max Battles / Fire Raid Attacker|Added from Batch 5 screenshot|
-|Darumaka (Galarian)|1103|15/11/6|Galarian|Standard|Evolution|KEEP|
-|Darumaka (Galarian)|262|10/10/10|Galarian / Ice; no other special attributes reported|Standard|Evolution / family comparison hold|Compare existing Galarian Darumaka 1103; user reports Galarian Darmanitan unregistered|
+|Darmanitan (Galarian)|2401|15/11/6|Galarian|Standard|Ice raid reserve / collection|Evolved from Galarian Darumaka 1103; user reports Tackle and Superpower; no investment approved|
+|Darumaka|786|11/11/14|Standard|Dynamax|Max Battles / Fire Raid Attacker|User reports Darmanitan preview 1718 CP, Max Flare level 1, other Max moves locked; evolution not approved|
+|Darumaka (Galarian)|262|10/10/10|Galarian / Ice; no other special attributes reported|Standard|Evolution / family comparison hold|Compare evolved Galarian Darmanitan 2401 and remaining family|
 |Dedenne|777|15/13/12|Favorited|Standard|Electric/Fairy Collection|Added from Batch 6 screenshot|
 |Deino|622|15/12/12|Favorited / XS Size|Standard|Dark/Dragon Raid Attacker / Hydreigon Base|Added from Batch 6 screenshot|
 |Deino|445|14/12/15|Research Encounter / Favorited|Standard|Dark/Dragon Raid Attacker|91% IV staged Hydreigon backup (favorited in Batch 6)|
@@ -125,7 +126,6 @@ with the game.
 |Drampa|1238|15/12/15|Standard|Standard|General use / PvP|KEEP confirmed; GL 94.99%, UL 96.36%|
 |Dratini|674|11/10/13|Shadow|Shadow|Dragon/Flying Shadow Raid Attacker|Added from Batch 2 screenshot|
 |Drifloon|806|15/15/7|Favorited|Standard|Ghost/Flying Collection / Drifblim Base|Added from Batch 4 screenshot; 2021 catch|
-|Drilbur|1081|15/15/9|Favorited|Standard|Ground/Steel Raid Attacker / Excadrill Base|Confirmed IVs; primary regular Excadrill raid investment candidate|
 |Drilbur|971|3/12/15|Standard|Standard|Excadrill PvP|Poké Genie GL 98.30%, UL 99.07%|
 |Drilbur|775|14/14/14|Standard|Standard|Excadrill candidate|KEEP; 2026 catch; balanced Excadrill candidate|
 |Drilbur|562|12/12/10|XS Size|Dynamax|Max Battles / Ground-Steel Attacker|Confirmed IVs; XS; Dynamax option for Max Battles|
@@ -134,8 +134,8 @@ with the game.
 |Dunsparce|247|0/15/9|Standard|Standard|PvP candidate|Evaluate Dudunsparce|
 |Duraludon|2201|4/4/15|Standard|Standard|Steel/Dragon Raid Attacker / Archaludon Base|Added from Batch 7 screenshot|
 |Duskull|298|15/12/14|Favorited|Standard|Ghost Collection / Dusknoir Base|Added from Batch 4 screenshot|
-|Eevee|587|13/13/10|XS Size|Dynamax|Max Battles / Showcase|80% IV Dynamax-eligible Eevee with XS tag|
-|Eevee|570|11/10/10|Dynamax Raid|Dynamax|Max Battles / Eeveelution option|KEEP confirmed in game; Dynamax; previous transfer approval canceled (Eevee 573 transferred by mistake)|
+|Eevee|587|13/13/10|XS Size|Dynamax|Max Battles / Showcase|80% IV Dynamax-eligible Eevee with XS tag; user reports no Max move upgrades|
+|Eevee|570|11/10/10|Dynamax Raid|Dynamax|Max Battles / Eeveelution option|KEEP confirmed in game; Dynamax; previous transfer approval canceled (Eevee 573 transferred by mistake); user reports no Max move upgrades|
 |Eevee|453|15/12/15|Favorited|Standard|Eeveelution Candidate|Added from Batch 2 screenshot|
 |Eevee|449|7/11/15|Standard|Standard|Umbreon / Great League PvP evaluation|End-of-day keep; protect pending PvP IV evaluation|
 |Eevee|442|11/15/14|Favorited|Standard|Eeveelution Candidate|KEEP protected; Umbreon GL 93.93%, UL 96.66%; earlier transfer approval canceled|
@@ -152,7 +152,8 @@ with the game.
 |Espurr|701|12/15/14|Purified / Favorited|Dynamax|Max Battles / Psychic Attacker|Added from Batch 6 screenshot|
 |Espurr|534|14/15/14|Favorited|Standard|Psychic Collection / Meowstic Base|Added from Batch 6 screenshot|
 |Eternatus|1857|12/11/14|Legendary / Favorited|Standard|Poison/Dragon Legendary Collection|Added from Batch 7 screenshot|
-|Excadrill|1467|15/12/15|Favorited|Standard|Ground/Steel Raid Attacker / Great League Range|Added from Batch 5 screenshot|
+|Excadrill|1467|15/12/15|Favorited|Standard|Ground/Steel Raid Attacker / Great League Range|Added from Batch 5 screenshot; user reports Scratch and Drill Run|
+|Excadrill|2564|15/15/9|Favorited|Standard|Ground Raid Attacker|User confirmed evolution from Drilbur 1081; Mud-Slap and Earthquake|
 |Exeggcute|545|6/8/15|Standard|Standard|Exeggutor|Protected|
 |Exeggcute|203|6/11/5|Standard|Standard|Exeggutor|Protected|
 |Exeggutor (Alolan)|3168|15/15/15|Alolan Form / Favorited|Standard|Grass/Dragon Raid / Gym Filler|Added from Batch 2 screenshot|
@@ -173,7 +174,6 @@ with the game.
 |Flareon|2314|9/4/11|Shiny / Favorited|Standard|Fire Raid / Shiny Collection|Added from Batch 2 screenshot; 2021 catch|
 |Fletchinder|644|11/14/11|Standard|Standard|Possible Lucky trade reserve|2021 catch; user wants trade reserve; trade eligibility unverified|
 |Fletchling|341|4/13/11|Standard|Standard|Talonflame PvP|Poké Genie GL 97.36%, UL 91.47%|
-|Fletchling|10|12/11/10|None reported|Standard|Transfer candidate|User reports no special attributes or personal keep reason; transfer not confirmed|
 |Flittle|374|11/11/13|Hatched; no other special attributes|Standard|Espathra registration candidate|User reports no personal keep reason and Espathra unregistered; 50-Candy evolution; no investment planned|
 |Flygon|2385|13/12/14|Favorited|Standard|Ground/Dragon Raid Attacker|87% IV top high-CP Flygon|
 |Flygon|1620|13/15/6|XL Size|Standard|Collection / Showcase|76% IV (15 Def) XL specimen|
@@ -240,8 +240,8 @@ with the game.
 |Hitmontop|1250|9/14/15|Favorited|Standard|Fighting Collection / Great League Range|Added from Batch 3 screenshot|
 |Hitmontop|907|15/11/12|Purified / Favorited|Dynamax|Max Battles / Fighting Attacker|Added from Batch 3 screenshot|
 |Hitmontop|902|14/11/12|Purified / Favorited|Dynamax|Max Battles / Fighting Attacker|Added from Batch 3 screenshot|
-|Honedge|762|10/14/14|Hatched|Standard|Aegislash PvP|KEEP; Shield GL 93.18%, UL 95.14%; Blade GL 96.29%, UL 97.03%; hatched 2026|
-|Honedge|762|13/10/12|Hatched|Standard|Aegislash PvP|KEEP; Shield GL 94.49%, UL 95.20%; Blade GL 95.99%, UL 95.00%; hatched 2026|
+|Honedge|762|10/14/14|Hatched|Standard|Aegislash PvP comparison hold|Dittobase Shield GL #1522, 94.49% at level 50 cap; previous Shield GL percentage superseded; older UL/Blade assessments unverified|
+|Honedge|762|13/10/12|Hatched|Standard|Aegislash PvP comparison hold|Dittobase Shield GL #2420, 93.18% at level 50 cap; previous Shield GL percentage superseded; older UL/Blade assessments unverified|
 |Hoopa|1430|14/15/14|Mythical / Favorited|Standard|Psychic/Ghost Mythical Collection|Added from Batch 6 screenshot; 2021 catch|
 |Hoppip|476|15/14/14|Favorited|Standard|Grass/Flying Collection / Jumpluff Base|Confirmed CP 476 (not 576) and IVs; high-IV Jumpluff candidate|
 |Hoppip|256|6/15/12|Standard|Standard|Great League / Grass-Flying|Poké Genie PvP IV score 80.2 (Good), league and evolution not specified; PvP hold|
@@ -261,8 +261,8 @@ with the game.
 |Jolteon|1234|15/15/14|Favorited|Standard|Electric Collection / Great League Range|Added from Batch 2 screenshot|
 |Jumpluff|893|10/15/12|Shiny / Favorited|Standard|Collection / Shiny Great League Option|Added from Batch 3 screenshot; 2022 catch|
 |Kabuto|753|11/12/14|Purified / Favorited|Dynamax|Max Battles / Rock-Water Attacker|Added from Batch 2 screenshot|
-|Kadabra|1398|15/15/2|Received in trade|Mega Candidate|Psychic Raid / Mega Alakazam Base|Added from Batch 1 screenshot; 2021 catch date; Alakazam unregistered|
-|Kadabra|1654|3/15/11|Received in trade|Standard|Research / review hold|No special attributes or personal keep reason reported; free evolution eligibility to verify|
+|Kadabra|1398|15/15/2|Not traded, per user correction|Mega Candidate|Psychic Raid / Mega Alakazam Base|2021 catch date; Alakazam unregistered; trade icon alone does not grant free evolution|
+|Kadabra|1654|3/15/11|Not traded, per user correction|Standard|Research / review hold|No special attributes or personal keep reason reported; trade icon alone does not grant free evolution|
 |Kakuna|92|9/9/4|Shiny / Favorited|Mega Candidate|Collection / Shiny Mega Beedrill Option|KEEP; Shiny collection / Shiny Mega Beedrill option; confirmed in game|
 |Karrablast|116|10/11/13|Standard|Standard|Escavalier evolution|KEEP; GL 94.49%, UL 96.70%|
 |Kecleon|325|12/7/15|Standard|Standard|Normal Collection / Rare Spawn|Added from Batch 4 screenshot|
@@ -304,7 +304,6 @@ with the game.
 |Machoke|855|12/15/14|Favorited|Standard|Fighting Collection / Machamp Base|Added from Batch 1 screenshot|
 |Machop|710|12/15/12|Favorited|Dynamax|Max Battles / Fighting Raid Attacker|Added from Batch 1 screenshot|
 |Machop|545|15/15/13|Favorited / XXL Size|Dynamax|Max Battles / Fighting Raid Attacker|Added from Batch 1 screenshot|
-|Machop|295|9/9/5|None reported|Standard|Transfer candidate|User reports no special attributes or personal keep reason; transfer not confirmed|
 |Machop|132|15/15/11|Standard|Standard|Machamp|Protected|
 |Magikarp|162|15/15/12|Favorited|Standard|Water Raid Attacker / Gyarados Base|Added from Batch 2 screenshot|
 |Magikarp|153|15/13/13|Current Buddy / Favorited|Dynamax|Max Battles / Water Raid Attacker|Added from Batch 2 screenshot|
@@ -330,7 +329,7 @@ with the game.
 |Meltan|444|13/12/15|Mythical / Favorited|Dynamax|Max Battles / Steel Attacker / Melmetal Base|Added from Batch 7 screenshot|
 |Meltan|439|10/15/14|Mythical / Favorited|Dynamax|Max Battles / Steel Attacker / Melmetal Base|Added from Batch 7 screenshot|
 |Meltan|433|11/12/12|Mythical / Favorited|Dynamax|Max Battles / Steel Attacker / Melmetal Base|Added from Batch 7 screenshot|
-|Meowscarada|843|15/11/0|Standard|Standard|Grass/Dark|Keep|
+|Meowscarada|1581|10/15/15|Favorited|Standard|Grass/Dark family representative|Evolved from Sprigatito 557 for A Paldean Adventure; Leafage and Grass Knot; confirmed 2026-12-26|
 |Meowstic|1198|15/15/10|Purified / Favorited|Dynamax|Max Battles / Psychic Attacker|Added from Batch 6 screenshot|
 |Meowth (Alolan)|323|12/12/12|Alolan Form|Standard|Dark Collection|Added from Batch 1 screenshot|
 |Meowth (Galarian)|151|15/15/7|Galarian Form / Favorited|Standard|Steel Collection / Perrserker Base|Added from Batch 1 screenshot|
@@ -352,7 +351,7 @@ with the game.
 |Munchlax|1068|14/14/14|Favorited|Standard|Baby Collection / Snorlax Base|Added from Batch 5 screenshot|
 |Munchlax|1060|14/12/14|Standard|Standard|Snorlax PvP|KEEP; GL 95.97%, UL 96.08%|
 |Nickit|288|10/15/13|Favorited|Standard|Dark Collection / Thievul Base|Added from Batch 7 screenshot|
-|Nidoran (Female)|201|3/11/15|Female; no special attributes|Standard|Nidoqueen registration candidate|User reports no personal keep reason; Nidoqueen unregistered; compare evolution cost and current research before acting|
+|Nidoran (Female)|201|3/11/15|Female; no special attributes|Standard|Nidoqueen registration candidate|User reports Nidorina registered, Nidoqueen unregistered and 97 female Nidoran Candy; no evolution approved|
 |Nidoran (Male)|431|1/15/13|Male|Standard|PvP candidate / Nidoking base|Kept from daily catches; gender confirmed male; low Attack/high Defense|
 |Ninetales|1151|15/11/12|Evolved (Dec 2026 CD) / Research|Standard|Fire Raid / Collection|84% IV; Energy Ball locked in|
 |Ninetales (Alolan)|974|15/13/11|Evolved (Dec 2026 CD) / Favorited|Standard|Ice/Fairy Collection / PvP|Chilling Water locked in|
@@ -367,7 +366,6 @@ with the game.
 |Oinkologne|1052|13/14/14|Evolved (Dec 2026 CD) / Favorited|Standard|Collection / Normal Entry|Mud-Slap locked in (favorited in Batch 7)|
 |Omanyte|855|15/10/11|Purified|Dynamax|Max Battles / Rock-Water Attacker|Added from Batch 2 screenshot|
 |Omanyte|686|12/13/14|Favorited|Standard|Rock/Water Collection / Omastar Base|Added from Batch 2 screenshot; 2021 catch|
-|Onix|471|15/14/15|Favorited|Mega Candidate|Rock/Ground Collection / Mega Steelix Base|Added from Batch 2 screenshot|
 |Oricorio|1933|14/9/11|Regional Form|Standard|Collection|Added from Batch 6 screenshot; 2022 catch|
 |Oricorio|1428|12/12/14|Regional Form / Favorited|Standard|Collection|84% IV 3-star regional (favorited in Batch 6)|
 |Pancham|540|14/11/15|Shadow / Favorited|Shadow|Fighting/Dark Shadow Hold / Pangoro Base|Added from Batch 6 screenshot|
@@ -398,10 +396,10 @@ with the game.
 |Popplio|574|15/14/13|Favorited|Standard|Preferred Primarina raid / registration candidate|User prefers this specimen over 627; Primarina unregistered; no evolution approved|
 |Popplio|370|0/14/14|Standard|Standard|Deferred Great League Primarina hold|GO Hub GL #3, 99.52% stat product; evolved CP and competitive fit unverified|
 |Porygon|1340|5/15/15|Standard|Standard|Normal Collection / Porygon-Z Base|Added from Batch 2 screenshot|
-|Porygon|1111|15/10/15|Standard|Standard|Normal Collection / Porygon-Z Base|Added from Batch 2 screenshot|
 |Porygon|602|8/12/13|Shadow|Shadow|Shadow Porygon2 / Porygon-Z option|Kept from daily catches; Poké Genie PvP IV 79.5 (Good); exact rated league/form unconfirmed|
 |Porygon|323|15/13/4|Shiny / Favorited|Standard|Collection / Shiny Porygon-Z Option|Added from Batch 2 screenshot|
 |Porygon|117|9/12/1|Shiny / Favorited|Standard|Collection / Shiny Porygon2 Option|Added from Batch 2 screenshot|
+|Porygon2|1758|15/10/15|Standard|Standard|Collection / Porygon-Z option|Evolved from Porygon 1111 for Ripple research; user reports Porygon-Z unregistered; confirmed 2026-12-26|
 |Primeape|959|13/11/15|Favorited|Standard|Fighting Collection / Annihilape Base|Added from Batch 1 screenshot|
 |Pumpkaboo|923|12/7/6|Standard|Standard|Ghost/Grass Collection / Gourgeist Base|Added from Batch 6 screenshot; 2023 catch|
 |Quaquaval|1934|15/5/1|Standard|Standard|Water/Fighting Gym Filler|47% IV (15 Atk) zero-Stardust filler|
@@ -414,7 +412,6 @@ with the game.
 |Ralts|217|10/15/14|Favorited|Mega Candidate|Psychic/Fairy Mega Base|Added from Batch 3 screenshot|
 |Rampardos|2073|12/13/13|Favorited|Standard|Rock Raid Attacker|Added from Batch 4 screenshot; 2021 catch|
 |Raticate (Alolan)|467|13/6/15|Alolan Form / XS Size|Standard|Collection review hold|Added from Batch 1 screenshot; size preference not confirmed|
-|Rattata (Alolan)|361|11/11/6|Alolan|Standard|Transfer candidate, not confirmed|User confirmed Alolan and no special attributes or personal keep reason; existing Alolan Raticate 467; research and trade safeguards in reconciliation notes|
 |Regidrago|2065|13/11/14|Legendary / Favorited|Standard|Dragon Raid Attacker|Added from Batch 7 screenshot|
 |Rhydon|2031|15/15/12|Best Buddy / Purified / Favorited|Dynamax|Max Battles / Ground-Rock Raid Attacker|Added from Batch 2 screenshot|
 |Rhyhorn|1353|15/6/10|Caught 2021 / Trade reserve|Standard|Lucky trade candidate|KEEP for trading; IVs 15/6/10|
@@ -430,6 +427,7 @@ with the game.
 |Rolycoly|248|12/14/12|Standard|Standard|Registration comparison hold|Prior transfer suggestion was not decisive against 249; compare 237 and 249 before selecting a registration candidate|
 |Rolycoly|249|13/13/11|None reported|Standard|Registration review hold|No special attributes or personal keep reason reported; Carkol and Coalossal unregistered|
 |Rolycoly|237|10/10/11|None reported|Standard|Registration / PvP comparison hold|User reports no special attributes or personal keep reason; Coalossal GL #1177, UL #284; compare 249 before selecting|
+|Rolycoly|247|12/10/15|GO Pass encounter|Unverified|Registration / family comparison hold|Compare 237, 248 and 249 before selecting; user reports 25 Candy|
 |Rookidee|274|13/13/13|Favorited|Dynamax|Max Battles / Flying Attacker|Added from Batch 7 screenshot|
 |Rookidee|228|14/7/10|Shadow|Shadow|Flying/Steel Shadow Hold / Corviknight Base|Added from Batch 7 screenshot|
 |Roselia|1410|4/8/11|Standard|Standard|Not assessed|Added from Batch 4, image 1 (2026-12-17\_00-33-13\_000.png); 2021 catch|
@@ -454,7 +452,6 @@ with the game.
 |Sandygast|255|5/15/12|Shadow / Team GO Rocket|Shadow|Shadow rarity / family review hold|User confirmed same previously listed specimen; Shadow Palossand GL #585, 96.97% stat product, but poor species viability; evolved CP unverified|
 |Scizor|2985|15/15/13|Favorited / XL Size|Standard|Not assessed|Added from Batch 3, image 3 (2026-12-17\_00-32-00\_000.png)|
 |Scorbunny|598|13/12/10|Standard|Dynamax|Max Battles / Fire Attacker|Added from Batch 7 screenshot|
-|Scorbunny|581|10/10/11|Standard|Standard|Transfer candidate, not confirmed|User confirmed neither Dynamax nor Gigantamax and no other special attributes or personal keep reason; estimated Cinderace CP 1648–1651, not in-game verified|
 |Scorbunny|253|5/10/14|Shiny / Favorited|Standard|Collection / Shiny Cinderace Base|Added from Batch 7 screenshot|
 |Scorbunny|80|14/15/11|Favorited|Standard|Fire Starter / Cinderace Base|Added from Batch 7 screenshot|
 |Scraggy|757|11/15/13|Standard|Standard|Not assessed|Added from Batch 5 image 4 (2026-12-17\_00-35-45\_000.png); 2021 catch|
@@ -516,9 +513,8 @@ with the game.
 |Spheal|510|10/12/10|Standard|Dynamax|Max Battle reserve|Added from Batch 4 image 4, 2026-12-17\_00-34-07\_000.png; user reports Max Move upgrades, levels unverified|
 |Spheal|314|8/5/10|Shadow|Shadow|Deferred Shadow Walrein PvP prospect|Previously pending; Max eligibility not reported; estimated Walrein evolution CP 940–943, unverified; GO Hub PvP IV results in reconciliation notes|
 |Spheal|399|10/15/10|Costume|Unverified|Costume collection hold|Final intake batch; user described costume as Christmas-themed; exact costume and evolution availability unverified|
-|Sprigatito|557|10/15/15|Favorited|Standard|Grass Starter / Meowscarada Base|Added from Batch 7 screenshot|
 |Spritzee|825|3/11/14|Standard|Standard|Not assessed|Added from Batch 6 image 2 (2026-12-17\_00-36-54\_000.png); 2022 catch|
-|Stantler|1334|10/13/3|Costume|Standard|Not assessed|Added from Batch 3, image 4 (2026-12-17\_00-32-19\_000.png); 2021 catch|
+|Stantler|1334|10/13/3|Costume|Standard|Costume collection hold|User confirms matching costume with 891; earlier snapshot lists a 2021 catch, not independently verified|
 |Stantler|30|15/15/8|XS Size|Standard|Collection / size|XS specimen|
 |Staravia|670|8/4/14|Standard|Standard|Not assessed|Added from Batch 4 image 6, 2026-12-17\_00-34-37\_000.png; 2021 catch|
 |Starly|302|14/15/12|Standard / XXL Size|Standard|Not assessed|Added from Batch 4 image 5, 2026-12-17\_00-34-22\_000.png|
@@ -526,6 +522,7 @@ with the game.
 |Staryu|489|15/14/13|Favorited|Standard|Not assessed|Added from Batch 2, image 3 (2026-12-17\_00-30-11\_000.png)|
 |Staryu|480|14/12/12|Favorited / XL Size|Standard|Not assessed|Added from Batch 2, image 3 (2026-12-17\_00-30-11\_000.png)|
 |Steenee|449|11/12/15|Favorited|Standard|Not assessed|Added from Batch 6 image 5 (2026-12-17\_00-37-41\_000.png)|
+|Steelix|1033|15/14/15|Favorited|Mega Candidate|Steel/Ground collection / Mega candidate|Evolved from Onix 471 for Ripple research; confirmed 2026-12-26; no Mega Evolution approved|
 |Stufful|573|14/14/15|Research Encounter|Standard|Bewear evolution|Excellent IVs|
 |Stufful|285|11/14/15|Standard|Standard|Not assessed|Added from Batch 6 image 5 (2026-12-17\_00-37-41\_000.png)|
 |Stunfisk|1461|2/3/8|Standard Unovan|Standard|Great League PvP|User confirms standard form|
@@ -586,10 +583,8 @@ with the game.
 |Umbreon|907|14/15/14|Costume / Favorited|Standard|Not assessed|Added from Batch 3, image 2 (2026-12-17\_00-31-43\_000.png)|
 |Umbreon|902|15/12/11|Research evolution (probable)|Standard|Umbreon / research completion|Likely evolved from Eevee 448 (15/12/11); IVs verified, origin based on user recollection|
 |Unfezant|2138|6/10/0|Standard|Standard|Not assessed|Added from Batch 5 image 3 (2026-12-17\_00-35-28\_000.png)|
-|Vanillish|682|15/15/15|Standard|Standard|Protected perfect IV|Added from Batch 5 image 5 (2026-12-17\_00-36-02\_000.png)|
+|Vanilluxe|1209|15/15/15|Standard|Standard|Protected perfect IV / collection|User confirms evolution from Vanillish 682; moves Astonish and Signal Beam|
 |Vanillite|169|15/15/14|Standard / in-game 2022 tag|Standard|Transfer candidate, not confirmed|User confirmed the 2022 label is an in-game tag; actual catch date not independently verified. No personal or purposeful trade hold previously reported; perfect Vanillish already owned|
-|Vanillite|511|13/0/12|Standard|Standard|Transfer candidate, not confirmed|User confirmed no special attributes or personal keep reason; evolution research safeguard in reconciliation notes|
-|Vanillite|420|14/13/6|Standard|Standard|Transfer candidate, not confirmed|User confirmed no special attributes or personal keep reason; evolution research safeguard in reconciliation notes|
 |Vaporeon|1799|13/14/14|Favorited|Standard|Not assessed|Added from Batch 2, image 5 (2026-12-17\_00-30-49\_000.png)|
 |Venipede|560|15/14/14|Standard|Standard|Not assessed|Added from Batch 5 image 4 (2026-12-17\_00-35-45\_000.png)|
 |Venipede|454|15/14/11|Favorited|Standard|Not assessed|Added from Batch 5 image 4 (2026-12-17\_00-35-45\_000.png)|
@@ -636,13 +631,123 @@ with the game.
 |Zorua|115|12/7/14|Standard|Standard|Not assessed|Added from Batch 5 image 5 (2026-12-17\_00-36-02\_000.png)|
 |Zubat|299|15/9/4|Shadow / 2021 catch|Shadow|Shadow collection|KEEP; GL 91.39%, UL 91.08%; Shadow Pokemon cannot be traded|
 |Zubat|218|4/15/13|Shadow|Shadow|Great League review hold|User reports Frustration; prior Golbat GL 96.14% matches GO Hub lookup; also a Shadow Crobat prospect; details in reconciliation notes|
-|Zubat|213|7/6/12|Shadow|Shadow|Transfer candidate, not confirmed|User reports Frustration and no other special attributes or personal keep reason; Shadow 218 is the preferred PvP reserve|
 |Zubat|177|10/14/12|Standard|Standard|Golbat PvP|KEEP; GL 95.85%, UL 95.39%|
 |Zygarde|1045|15/15/13|Legendary / Favorited|Standard|Not assessed|Added from Batch 6 image 4 (2026-12-17\_00-37-25\_000.png)|
+|Swablu|447|12/15/10|Hatched|Unverified|New catch / review hold|Compare Altaria 1099 and Swablu 448 and Shadow 159; 400-Candy evolution is not approved|
+|Tangela|943|14/11/15|GO Pass / costume|Unverified|Costume / research comparison hold|User confirms Evolve button and 92 Tangela Candy; item-evolution candidate not approved|
+|Wooper|257|11/13/12|Male / Paldean / GO Pass / costume|Paldean|Costume / PvP comparison hold|User confirms Paldean form and matching owned costume; compare with costume Clodsire 1390|
+|Dedenne|769|14/11/13|GO Pass / costume|Unverified|Costume collection hold|Distinct costume from ordinary Dedenne 777; no transfer approved|
+|Wooloo|294|14/13/13|GO Pass / costume|Unverified|Costume collection hold|Compare separately from Dynamax Wooloo 284; Max eligibility not reported|
+|Delibird|945|10/15/9|Costume|Unverified|New catch / review hold|User reports same costume as owned Delibird|
+|Snover|531|11/10/13|None reported|Unverified|New catch / review hold|Distinct from existing 531 CP 13/8/11; compare by IVs|
+|Snover|437|11/14/7|None reported|Unverified|New catch / review hold|Compare entire family|
+|Aron|90|9/12/10|None reported|Unverified|New catch / review hold|Compare family|
+|Vanillite|42|7/14/12|None reported|Unverified|New catch / review hold|Compare protected perfect Vanillish and existing research holds|
+|Tinkatink|475|14/11/13|Hatched|Unverified|New catch / review hold|Compare 361 CP and shiny Tinkaton|
+|Swinub|290|10/11/10|Research encounter|Unverified|New catch / review hold|Compare family and research uses|
+|Swinub|226|5/3/10|None reported|Unverified|New catch / review hold|Compare family|
+|Darumaka (Galarian)|99|11/8/9|Galarian / XXS|Unverified|New catch / family review hold|User confirms Galarian form; Max eligibility not reported|
+|Darumaka (Galarian)|221|8/10/13|Galarian|Unverified|New catch / family review hold|User confirms Galarian form; Max eligibility not reported|
+|Cetoddle|549|15/13/13|Research encounter|Unverified|New catch / review hold|Compare 547 CP 14/14/13|
+|Pikipek|528|5/15/12|None reported|Unverified|New catch / review hold|Compare Pikipek 110 and Trumbeak 992 and research|
+|Eevee|338|9/14/7|None reported|Unverified|New catch / review hold|Compare existing Eevee and evolution options|
+|Aerodactyl|2513|15/8/12|None reported|Unverified|New catch / review hold|Compare existing Mega candidates and raid roster|
+|Greedent|1162|13/5/12|XXL|Unverified|New catch / review hold|Compare Skwovet family and size preference|
+|Dialga|2263|14/9/14|Shadow / raid|Shadow / form unverified|Legendary / battle review hold|Compare existing Shadow Dialga; preserve both pending individual assessment|
+|Quaxly|603|14/13/15|Hatched|Unverified|New catch / review hold|Compare Quaxly 447 and Quaquaval 1934|
+|Makuhita|169|9/12/12|Shadow / Rocket Grunt|Shadow|New catch / review hold|Compare Shadow Makuhita 299 and existing Fighting attackers|
+|Darumaka (Galarian)|364|15/13/15|Galarian / Ice|Unverified|New catch / Ice family comparison hold|User confirms Galarian form; compare Galarian Darmanitan 2401 and other Darumaka|
+|Darumaka (Galarian)|590|1/11/14|Galarian / Ice|Unverified|New catch / PvP and family comparison hold|User confirms Galarian form; compare family and PvP viability|
+|Aegislash (Shield Forme)|865|14/12/13|Evolved from XXS Honedge 775|Unverified|Collection|User confirms evolution from Doublade 1371; moves Air Slash and Flash Cannon; Honedge 762 10/14/14 remains a separate PvP prospect|
+|Abomasnow|1267|15/15/10|Evolved from Snover 620|Unverified|Collection / possible Mega candidate|User confirms evolution; moves Leafage and Blizzard; shiny Snover 497 remains separate|
+|Ninetales|1893|13/8/14|Fire type|Kantonian / Max eligibility unverified|New catch / Fire raid comparison hold|Compare Ninetales 1151 with Energy Ball and existing Fire roster|
+|Stunfisk (Galarian)|1273|15/14/7|XL size / Ground-Steel|Galarian / Max eligibility unverified|New catch / PvP comparison hold|Compare Galarian 1192 and Unovan specimens; no investment approved|
+|Squirtle|206|13/14/12|Shadow|Shadow|New catch / family comparison hold|Compare Water raid, Mega and Max roles without assuming purification|
+|Seviper|523|12/13/13|None reported|Unverified|New catch / regional collection review hold|Regional availability and user's collection preference to consider|
+|Vanillite|254|14/8/15|None reported|Unverified|New catch / family comparison hold|Compare perfect Vanillish and existing research holds|
+|Vanillite|303|14/8/7|None reported|Unverified|New catch / family comparison hold|Compare perfect Vanillish and existing research holds|
+|Diglett (Alolan)|372|14/14/10|Alolan|Unverified|New catch / family comparison hold|User confirms Alolan and Alolan Dugtrio registered; shiny Kanto Diglett 439 is separate|
+|Cranidos|358|5/2/1|Shadow|Shadow|New catch / Rock raid comparison hold|Shadow Rampardos is a strong but fragile Rock attacker; compare regular Cranidos 1021 and Rampardos 2073 before spending|
+|Snorlax|1656|8/8/14|None reported|Unverified|New catch / gym and family comparison hold|Compare Snorlax 1564, Shadow 649 and Munchlax; Blissey 2118 is preferred ready defender|
 
 
 ## Reconciliation and decisions
 
+The dated family reviews below preserve earlier assessments. For current
+approval and completion status, use the specimen rows and the latest decisions.
+
+- December 26: added GO Pass encounters costume Stantler 891 CP 11/10/14 and
+  Rolycoly 247 CP 12/10/15. First pass covers 2/2 families, both held for
+  comparison. User reports 39 Stantler and 25 Rolycoly Candy as snapshots.
+  Last confirmed storage was 662/675 before these encounters and Bisharp;
+  665/675 is projected if nothing else changed, not a confirmed current count.
+- December 26: user confirms Stantler 891 and 1334 have the same costume.
+  Propose 891 as a transfer candidate while retaining 1334 for the costume and
+  potential flexibility of its reported older catch date; no trade is planned.
+  [GO Hub](https://db.pokemongohub.net/pokemon/234) rates Stantler poorly for
+  raids and PvP. No tracked Stantler-specific research need was identified.
+  User subsequently confirmed transferring 891; its row was removed.
+- December 26: user confirms completing Precious Paths stage 11 and obtaining
+  Bisharp 1202 CP 13/13/15. Added the specimen as a family comparison hold.
+  Last confirmed storage was 662/675 before this catch; 663/675 is projected
+  if nothing else changed, not a reported current count.
+- December 26: user confirms transferring all eight approved specimens:
+  Alolan Rattata 361 CP 11/11/6; costume Delibird 14 CP 15/10/7 and 386 CP
+  15/13/4; Shadow Zubat 213 CP 7/6/12; Vanillite 511 CP 13/0/12 and 420 CP
+  14/13/6; Scorbunny 581 CP 10/10/11; and Fletchling 10 CP 12/11/10. Removed
+  these eight rows. User subsequently confirms the in-app count is 662/675;
+  the 660-row ledger remains two below that count and the difference is
+  unresolved.
+- December 26: user confirms the Precious Paths evolve-10 task is complete and
+  approves transferring Shadow Zubat 213, Vanillite 511 and 420, Scorbunny 581,
+  and Fletchling 10. None of these transfers is confirmed completed.
+- December 26: user confirms Doublade 1371 evolved to Aegislash 865 with
+  Air Slash and Flash Cannon. Four alternative evolutions have now been
+  completed since the last confirmed Precious Paths counter of 6/10, projecting
+  10/10; the counter is unreported. The five Precious Paths comparison holds
+  are released for individual transfer review, not approved for transfer;
+  verify the counter before acting on them.
+- December 26: user confirms Honedge 775 evolved to Doublade 1371, Snover
+  620 to Abomasnow 1267 (Leafage / Blizzard), and perfect Vanillish 682 to
+  Vanilluxe 1209 (Astonish / Signal Beam). Doublade's Aegislash evolution
+  preview is 865 CP; the second evolution is not confirmed. The preview is
+  consistent with [Doublade](https://db.pokemongohub.net/pokemon/680) and
+  [Shield Forme](https://www.dittobase.com/pokemon-go/pokedex/aegislash-shield)
+  base stats and the reported IVs; the species change reduces CP.
+- December 26: user approved evolving Honedge 775 through Aegislash, Snover
+  620 to Abomasnow, and perfect Vanillish 682 to Vanilluxe, with respective
+  Candy budgets of 125, 50 and 100. No evolution or spending had been confirmed
+  at that point. The user later chose to wait on Dynamax Darumaka.
+- December 26, 20:31 Eastern: added 15 newly reported catches across 12
+  families. User reports 670/675 storage and two Eggs in incubators; no
+  transfer, hatch or other unreported action is inferred. User confirms
+  Darumaka 364 and 590 are Galarian and Diglett 372 is Alolan. Latest intake
+  first pass covers 12 of 12 families; all have unresolved holds or transfer
+  decisions. Keep all other previously recorded review holds. Candy balances
+  are dated snapshots in the action backlog, not live balances.
+- Delibird 14 CP 15/10/7 and 386 CP 15/13/4: user corrected both to the same
+  costume as the existing specimen and approved both transfers, not yet
+  confirmed completed. Retain costume 865 and hold costume 945 for comparison.
+  [GO Hub](https://db.pokemongohub.net/pokemon/225) describes poor raid and
+  PvP utility, and Delibird does not evolve. No tracked family-specific research
+  or purposeful trade reserve was identified; exceptions can be flagged.
+- Honedge comparison, December 26: [Dittobase PvP IV checker](https://www.dittobase.com/pokemon-go/pvp-ivs?pokemon=aegislash-shield),
+  Aegislash Shield, Great League 1500 CP cap, level 50 maximum without Best
+  Buddy, full 0–15 pool: 775 CP 14/12/13 is overall #3198/4096, 92.05% stat
+  product, target level 39 and 1492 CP; 762 CP 10/14/14 is #1522/4096, 94.49%,
+  level 41.5 and 1497 CP; 762 CP 13/10/12 is #2420/4096, 93.18%, level 40.5
+  and 1500 CP. The prior Shield Great League percentages for the two 762 CP
+  rows contradicted these specimen-specific results and are superseded; their
+  older Ultra League and Blade assessments are unverified. For a level 40 cap,
+  the same checker gives 775 #166, 97.79%, level 39, 1492 CP; 762 10/14/14
+  #167, 97.77%, level 40, 1469 CP; and 762 13/10/12 #192, 97.62%, level 40,
+  1490 CP. These are stat-product percentages relative to each level-cap pool,
+  not win rates. Verify current levels and evolved CP before any league build;
+  at the time of this comparison no evolution or investment had been approved;
+  Honedge 775 was subsequently approved for evolution, not a PvP build.
+- December 26: user confirmed transferring costume Tangela 539 CP 11/15/2.
+  Removed that row; costume Tangela 943 remains a possible item-evolution
+  candidate, and the previous research comparison holds remain.
 - December 25: user reported 645/675 occupied, two incubating Eggs hatched,
   one Team GO Rocket Grunt defeated, and three Pokemon from research tasks.
   Added Flittle 374 and Popplio 627, both hatched, plus Rolycoly 237, costume
@@ -665,7 +770,7 @@ with the game.
 - Pikipek family, December 25: compare Pikipek 110 CP 9/13/3 with existing Trumbeak 992 CP 6/15/12. [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), checked December 25, 2026 for Toucannon, Great League 1500 CP cap, level 50 maximum without Best Buddy and full 0–15 pool: 110 is overall #2481/4096, 94.43% stat product, target level 20.5, 1480 CP; 992 is #1728/4096, 95.25%, target level 20, 1467 CP. These are stat products, not win rates; evolved CP and league eligibility are unverified. [GO Hub](https://db.pokemongohub.net/pokemon/733) describes Toucannon as a decent but not top Flying raid attacker; [Dittobase](https://www.dittobase.com/pokemon-go/pokedex/toucannon/pvp) ranks its Ultra League performance higher than Great League. User reports 110 has no special attributes or personal keep reason; Toucannon registration, Candy and other active research are not confirmed. Its 25-Candy evolution could advance Precious Paths; hold for R-030 comparison before any transfer. No transfer or spending approved.
 - Blissey family, December 26: user reports Blissey 2118 CP 5/3/11 has no special attributes or personal keep reason, actively uses Blissey for gym defense, generally places one, and prefers the best ready-to-place option. Keep 2118 as the primary ready defender. User confirms keeping Chansey 1012 CP 11/14/13 for longer, unattended stays. User initially approved transferring Blissey 1157 CP 14/11/12 but subsequently requested a temporary hold; it remains in the inventory. IVs affect stats slightly, but species and level matter more; see [Pokémon GO Hub's IV guide](https://pokemongohub.net/post/guide/pokemon-go-iv-guide-explained/) and [Niantic's Gym help](https://niantic.helpshift.com/hc/en/6-pokemon-go/faq/83-battling-at-gyms/).
 - Cubchoo family, December 26: user reports Cubchoo 432 CP 11/11/13 has no special attributes and Beartic is unregistered. Hold as a possible dex-registration and Precious Paths evolve-10 candidate; verify 50 Cubchoo Candy, research progress and current move timing before any evolution. No evolution or spending approved.
-- Darumaka family, December 26: user reports Galarian Darmanitan unregistered, standard Kantonian Darmanitan registered, and no additional special attributes on Galarian Darumaka 262 CP 10/10/10. Compare Galarian candidates 1103 CP 15/11/6 and 262 CP for the unregistered dex entry and potential Ice role. Retain Dynamax Kantonian Darumaka 786 CP as a distinct Max/fire role. Verify Candy, research progress, move timing and Ice-roster fit before evolution. No evolution or transfer approved.
+- Darumaka family, December 26: user previously reported Galarian Darmanitan unregistered, standard Kantonian Darmanitan registered, and no additional special attributes on Galarian Darumaka 262 CP 10/10/10. User later confirmed evolving Galarian Darumaka 1103 CP 15/11/6 into Darmanitan 2401 CP. Retain Dynamax Kantonian Darumaka 786 CP as a distinct Max/fire role; verify moves and Ice-roster fit before investment. No transfer or additional spending approved.
 - Illumise, December 26: user confirmed transferring 907 CP 10/14/7. Removed from the ledger.
 - Sneasel family, December 26: user confirms Sneasel 828 CP 7/9/15 is the standard Johto form with no other special attributes and Weavile is unregistered. Hold as a possible registration and Precious Paths evolution; ordinarily 100 Candy and one Sinnoh Stone are needed. Compare against the distinct Dynamax Sneasel and Hisuian Sneasel roles; verify resources and Ice/Dark roster fit before evolving. No evolution or transfer approved.
 - Stunfisk family, December 26: user confirms 1192 CP 11/14/11 is Galarian and existing 1461 CP 2/3/8 is standard Unovan. Catching the Galarian form registers it; no separate confirmation needed. [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), Great League 1500 CP cap, level 50 maximum without Best Buddy, full IV pool: 1192 is overall #1785/4096, 95.06% stat product, target level 25 and 1490 CP. This is stat product, not win rate. [PoGoCoach](https://pogocoach.com/pokemon/stunfisk-galarian) rates the species as a strong Great League option; rankings vary by simulation. Keep 1192 as a future Great League candidate, not an active investment. No transfer or spending approved.
@@ -689,21 +794,29 @@ with the game.
 - Spheal review, December 25: Shadow Spheal 314 CP 8/5/10 as Shadow Walrein ranks Great League #2060, 94.99%, level 20.5, 1484 CP; Ultra League #2020, 95.79%, level 39, 2498 CP, according to [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), maximum level 50 without Best Buddy and all 4,096 spreads. Percentages are stat products, not win rates. Confirm evolved CP, moves and current move-event availability before a build. User reports 510 CP has Max Move upgrades and access to a local group for harder Max Battles; upgrade levels and group needs are unverified. Dynamax Spheal 518 and 510 and costume Spheal 399 remain on hold; no transfers, evolutions, power-ups or moves confirmed.
 - Sandshrew review, December 25: [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), Great League, maximum level 50 without Best Buddy and all 4,096 spreads: Alolan Sandslash from 521 CP 10/11/12 #739, 96.54%, level 22.5, 1497 CP; Shadow Alolan Sandslash from 262 CP 7/8/9 #2052, 94.90%, level 23, 1483 CP. Percentages are stat products, not win rates; evolved CPs are estimates requiring in-game verification. User reports Kanto Sandslash is not registered and does not have Kanto Sandshrew 987 CP 13/2/0; that row was removed as a record correction, not a confirmed transfer. Alolan Max, standard and Shadow roles are distinct; no transfer or investment confirmed.
 - Grubbin review, December 25: [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), Charjabug from Grubbin 623 CP 2/0/12, Great League, all 4,096 spreads: maximum level 50 without Best Buddy #707, 97.08%, level 41, 1496 CP; maximum level 40 #1705, 95.11%, level 40, 1478 CP. Percentages are stat products, not win rates. Estimated immediate evolved CP 1139–1140 requires in-game verification. User describes costume Charjabug 958 CP as having a bow on its head and reports a visible but disabled Evolve button; the blocker and exact costume remain unverified. It remains a raid and collection review hold. No evolution, transfer or spending confirmed.
-- Rattata review, December 25: user confirmed 361 CP 11/11/6 is Alolan with no special attributes or personal keep reason, and Kanto Raticate is registered. Existing Alolan Raticate 467 CP 13/6/15 is already evolved and held pending the user's preference for its XS size. [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), Alolan Raticate, Great League, maximum level 50 without Best Buddy, all 4,096 spreads: evolved 361 CP #2679, 94.14%, level 35.5, 1498 CP; existing 467 CP #2601, 94.24%, level 34, 1496 CP. These are stat products, not win rates. Evolved CP of 361 has not been verified. Neither is an immediate PvP build; [GO Hub](https://db.pokemongohub.net/pokemon/20-Alola) rates the species Great League #436 and an F-tier Dark raid attacker. Rattata 361 is a transfer candidate, not approved or confirmed: no family-specific tracked research reservation or intended trade identified; newly caught Normal types may advance party research, but this existing specimen cannot. Untracked needs remain possible.
-- Vanillite review, December 25–26: protect perfect Vanillish 682 CP 15/15/15. User confirmed no special attributes or personal keep reason for 511 CP 13/0/12 and 420 CP 14/13/6, and previously reported no personal or purposeful trade hold for 169 CP 15/15/14. User clarified that 169 has an in-game 2022 tag; actual catch date is not independently verified. All three are transfer candidates, not approved or confirmed: perfect Vanillish already covers the family's protected collection role, and no family-specific tracked research reservation is identified. The active Precious Paths evolve-10 task could use a 25-Candy Vanillite evolution if desired; 511 and 420 remain temporary comparison holds. Untracked research needs remain possible. [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), Great League, maximum level 50 without Best Buddy and all 4,096 spreads: 511 as Vanillish #3342, 93.07%, level 41, 1497 CP; as Vanilluxe #3103, 93.81%, level 19.5, 1487 CP. 420 as Vanillish #3233, 93.23%, level 38.5, 1492 CP; as Vanilluxe #3134, 93.77%, level 19, 1481 CP. Percentages are stat products, not win rates. Estimated immediate Vanilluxe CPs 1448–1451 and 1168–1170 respectively are unverified. No transfer or spending confirmed.
+- Rattata review, December 25–26: user confirmed 361 CP 11/11/6 is Alolan with no special attributes or personal keep reason, and Kanto Raticate is registered. Existing Alolan Raticate 467 CP 13/6/15 is already evolved and held pending the user's preference for its XS size. [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), Alolan Raticate, Great League, maximum level 50 without Best Buddy, all 4,096 spreads: evolved 361 CP #2679, 94.14%, level 35.5, 1498 CP; existing 467 CP #2601, 94.24%, level 34, 1496 CP. These are stat products, not win rates. Evolved CP of 361 has not been verified. Neither is an immediate PvP build; [GO Hub](https://db.pokemongohub.net/pokemon/20-Alola) rates the species Great League #436 and an F-tier Dark raid attacker. User approved transferring Rattata 361 after its Precious Paths comparison hold was released; transfer completion is not confirmed. No family-specific tracked research reservation or intended trade identified; newly caught Normal types may advance party research, but this existing specimen cannot. Untracked needs remain possible.
+- Vanillite review, December 25–26: protect perfect Vanilluxe 1209 CP 15/15/15, evolved from Vanillish 682. User confirmed no special attributes or personal keep reason for 511 CP 13/0/12 and 420 CP 14/13/6, and previously reported no personal or purposeful trade hold for 169 CP 15/15/14. User clarified that 169 has an in-game 2022 tag; actual catch date is not independently verified. All three are transfer candidates, not approved or confirmed: perfect Vanilluxe covers the family's protected collection role, and no family-specific tracked research reservation is identified. The 511 and 420 Precious Paths comparison holds were released after four selected alternatives were evolved; verify the projected task counter before any transfer. Untracked research needs remain possible. [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), Great League, maximum level 50 without Best Buddy and all 4,096 spreads: 511 as Vanillish #3342, 93.07%, level 41, 1497 CP; as Vanilluxe #3103, 93.81%, level 19.5, 1487 CP. 420 as Vanillish #3233, 93.23%, level 38.5, 1492 CP; as Vanilluxe #3134, 93.77%, level 19, 1481 CP. Percentages are stat products, not win rates. Estimated immediate Vanilluxe CPs 1448–1451 and 1168–1170 respectively are unverified. No transfer of these three specimens is confirmed.
 - Zubat review, December 25: [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), Great League, maximum level 50 without Best Buddy and all 4,096 spreads: Shadow Zubat 213 CP 7/6/12 as Shadow Golbat #2236, 94.20%, level 28.5, 1482 CP; as Shadow Crobat #1930, 94.99%, level 21, 1480 CP. Shadow Zubat 218 CP 4/15/13 as Shadow Golbat #775, 96.14%, level 28, 1475 CP; as Shadow Crobat #24, 98.92%, level 21, 1497 CP. Percentages are stat products, not win rates; neither IV rank alone establishes competitive value. Estimated immediate Shadow Crobat CPs 915–919 and 925–929 respectively are unverified. User reports both 213 and 218 know Frustration and 213 has no other special attributes or personal keep reason. Shadow 213 is a transfer candidate, not approved or confirmed: 218 is a preferred PvP reserve, no family-specific tracked research reservation is identified, and Shadow Pokémon cannot be traded; untracked needs remain possible. Retain 218 as a deferred PvP prospect, 299 as a Shadow collection/raid review hold, and standard 177 and Crobat 1542 for now. No transfer or spending confirmed.
 - Treecko review, December 25: [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), Sceptile, maximum level 50 without Best Buddy and all 4,096 spreads: Grovyle 385 CP 0/15/9, Great League #82, 98.06%, level 20.5, 1488 CP; Treecko 798 CP 1/13/13, Ultra League #26, 99.36%, level 38, 2493 CP. Percentages are stat products, not win rates. Estimated immediate Sceptile CPs are 648–650 and 2199–2202 respectively; Treecko 567 CP 12/11/10 estimates 1517–1520. These are unverified and the latter two are above the Great League cap. [GO Hub](https://db.pokemongohub.net/pokemon/254/pvp) ranks Sceptile Great League #558 and Ultra League #419, so strong IV ranks do not make these builds priorities. User plans to play the [January 2 Treecko Community Day Classic](https://pokemongo.com/en/news/communitydayclassic-treecko-jan-2027), reports 79 Treecko Candy and says Sceptile is not registered. Hold all three through the event and compare catches, Candy and purposes before any evolution. Grovyle-to-Sceptile costs 100 Candy; Treecko-to-Sceptile costs 125. No evolution, transfer or spending confirmed.
 - Scorbunny review, December 25: [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), maximum level 50 without Best Buddy and all 4,096 spreads: Scorbunny 581 CP 10/10/11 as Raboot, Great League #2422, 94.92%, level 30.5, 1489 CP; theoretical Cinderace Great League #1724, 95.17%, level 18, 1485 CP. Percentages are stat products, not win rates. Its estimated immediate evolved Cinderace CP is 1648–1651, above the Great League cap; in-game verification is needed. User confirmed 581 is neither Dynamax nor Gigantamax and has no other special attributes or personal keep reason. It is a transfer candidate, not approved or confirmed: existing Dynamax 598, shiny 253, Cinderace 1495, Raboot 651 and Scorbunny 80 remain holds for their potential Max, collection or other roles. No family-specific tracked research reservation or intended trade identified; an evolution could advance active Precious Paths, and untracked research needs remain possible. Blast Burn was available by evolving Raboot during [December Community Day](https://pokemongo.com/news/community-day-december-2026?hl=en_us); that window has passed. No transfer or spending confirmed.
 - Tangela review, December 25: [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), Tangrowth from Tangela 221 CP 11/12/5, Great League, maximum level 50 without Best Buddy and all 4,096 spreads: #1909, 95.31% stat product, level 18, 1486 CP. Stat product is not win rate. Estimated immediate evolved CP 302–303 is unverified. User reports 221 has no special attributes or personal keep reason; hold pending comparison with other current item-evolution research candidates. User reports both Shadow 486 and 468 know Frustration, and 468 has no other special attributes or personal keep reason. Both remain on hold while assessing whether two Shadow Grass attackers justify their costs; [GO Hub](https://db.pokemongohub.net/pokemon/465-Shadow) rates Shadow Tangrowth a strong Grass raid option. Tangela evolution ordinarily requires 100 Candy and a Sinnoh Stone and may advance both current A Ripple in Time and Precious Paths evolution tasks; check current task state, specimen eligibility, Candy and Stones before any action. Standard 1809 and costume Tangrowth 2150 remain holds. No transfer, evolution or spending confirmed.
 - Ekans review, December 25: [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), regular Arbok from Ekans 556 CP 13/1/13, Great League, maximum level 50 without Best Buddy and all 4,096 spreads: #2989, 93.90% stat product, level 29, 1498 CP. This is not a win rate. Estimated immediate evolved CP 1187–1189 was unverified. User reports Arbok is registered and confirmed transferring Ekans 556; no spending confirmed.
 - Miltank review, December 25: [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), maximum level 50 without Best Buddy and all 4,096 spreads: 1172 CP 11/13/13, Great League #1058, 96.02%, level 23, 1497 CP; Ultra League #229, 97.71%, level 47.5, 2500 CP. Transferred 1213 CP 10/6/15: Great League #3486, 92.84%, level 23, 1469 CP; Ultra League #459, 97.05%, level 49, 2498 CP. Percentages are stat products, not win rates. Ultra builds require substantial XL investment. [GO Hub](https://db.pokemongohub.net/pokemon/241/pvp) ranks the species #132 Great League and #101 Ultra League; fit and affordability remain separate from IV ranks. Hold 1172 as a deferred Great League prospect. User confirmed transferring 1213; no spending confirmed.
-- Abra family review, December 25: user reports Alakazam is not registered, 88 Abra Candy, both Kadabra were received in trades, and 1654 CP 3/15/11 has no special attributes or personal keep reason. Traded Pokemon cannot be traded again, so the 2021-dated 1398 CP 15/15/2 is not a trade reserve. Hold 1398 as a potential registration and Mega candidate; hold 1654 while considering free evolution for Precious Paths. Kadabra received in a trade can evolve without Candy, subject to in-game confirmation. Compare their higher Attack versus higher current level, current research progress and move events before acting. No transfer or evolution confirmed.
+- Abra family review: Alakazam is unregistered; 88 Abra Candy was previously
+  reported. On December 26 the user corrected the earlier trade status: neither
+  Kadabra 1398 CP 15/15/2 nor 1654 CP 3/15/11 has been traded. A trade icon
+  indicates eligibility, not that these specimens already have a free
+  evolution. A recipient can evolve a received eligible Pokemon for no Candy,
+  but cannot trade it back; trading one does not change the other. Hold 1398 as
+  a potential registration and Mega candidate and 1654 for comparison. No
+  trade, evolution or transfer confirmed.
 - Wooper family review, December 25: user identifies Wooper 169 CP 10/4/1 as Paldean, and describes its costume and those of Paldean Wooper 96 CP and Clodsire 1390 CP as matching Santa-like hats. Exact costume identification is unverified. [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), Great League, level 50 maximum without Best Buddy, all 4,096 spreads: Johtonian Wooper 338 CP 8/15/15 as Quagsire #283, 97.40%, level 27.5, 1500 CP; Paldean Wooper 169 CP as Clodsire #2917, 93.26%, level 29.5, 1497 CP; Paldean Wooper 96 CP 13/7/10 as Clodsire #3281, 92.66%, level 28, 1489 CP; Clodsire 1390 CP 15/14/15 #3646, 91.97%, level 26.5, 1474 CP. These are stat products, not win rates. Quagsire and Clodsire rank #5 and #12 respectively in their [Great League species](https://db.pokemongohub.net/pokemon/195/pvp) [analyses](https://db.pokemongohub.net/pokemon/980/pvp); existing Clodsire already fits the cap. User confirmed transferring costume Wooper 169 on December 25 and costume Wooper 96 on December 26. No spending confirmed.
 - Fletchling family review, December 25: [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), regular Talonflame, Great League, maximum level 50 without Best Buddy, all 4,096 spreads: Fletchling 341 CP 4/13/11 #424, 97.36%, level 25.5, 1490 CP; Fletchling 10 CP 12/11/10 #2714, 94.34%, level 24.5, 1482 CP; Fletchinder 644 CP 11/14/11 #1076, 96.27%, level 24.5, 1491 CP. Percentages are stat products, not win rates; evolved CPs remain unverified. [GO Hub](https://db.pokemongohub.net/pokemon/663/pvp) ranks Talonflame #112 Great League and #41 Ultra League. [Dittobase](https://www.dittobase.com/pokemon-go/pokedex/talonflame/moves) lists Incinerate as a legacy move. User says Talonflame is registered and 10 CP has no special attributes or personal keep reason. Fletchling 10 is a transfer candidate, not approved or confirmed: 341 is a stronger Great League prospect and 644 is another possible evolution; no family-specific research hold or intended trade identified. Evolving 10 could advance Precious Paths and untracked needs remain possible. User wants 644, a 2021 catch, reserved for a possible trade; verify eligibility, Lucky allowance and partner interest. No transfer or investment confirmed.
 - Shellos family review, December 25: user confirms Shellos 956 CP 13/9/12 and Gastrodon 1461 CP 10/11/13 are West Sea. [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), West Sea Gastrodon, maximum level 50 without Best Buddy and all 4,096 spreads: existing 1461 CP, Great League #1058, 96.12%, level 23.5, 1493 CP, Ultra League #103, 98.19%, level 49.5, 2499 CP; Shellos 956 CP, Great League #3333, 93.27%, level 23, 1473 CP, Ultra League #682, 96.46%, level 48.5, 2489 CP. Stat products are not win rates. Estimated immediate evolved CP for 956 was 1984–1986, above the Great League cap, unverified. [PikaStat](https://pikastat.com/pokemon/gastrodon/) reports Gastrodon is playable in both leagues, but Ultra builds require substantial XL investment. Hold 1461 as a deferred Great League option and East Sea Shellos 611 CP for its regional form and 2021 date. User confirmed transferring Shellos 956; no investment confirmed.
 - Fidough family review, December 25: protect perfect Fidough 633 CP 15/15/15. User says Dachsbun is unregistered and confirmed transferring Fidough 229 CP 11/0/14. [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), regular Dachsbun from 229 CP, Great League, level 50 maximum without Best Buddy, all 4,096 spreads: #1872, 94.53% stat product, level 26.5, 1494 CP. This is not a win rate. [GO Hub](https://db.pokemongohub.net/pokemon/927/pvp) ranks Dachsbun #486 Great League. Perfect 633 can provide registration while remaining protected, subject to evolution choice and 50 Candy; no evolution confirmed.
 - Rolycoly family review, December 25: [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), regular Coalossal, Great League, level 50 maximum without Best Buddy, all 4,096 spreads: Rolycoly 248 CP 12/14/12 #3337, 93.01%, level 22.5, 1472 CP; Rolycoly 249 CP 13/13/11 #3244, 93.16%, level 22.5, 1475 CP. Percentages are stat products, not win rates; evolved CPs unverified. [GO Hub](https://db.pokemongohub.net/pokemon/839/pvp) ranks Coalossal #184 Great League and #87 Ultra League. The prior 92.75% label for 248 matches the checker's base Rolycoly result, not its Coalossal result. User reports neither evolution is registered and neither specimen has special attributes or a personal keep reason. The previous suggestion to transfer 248 over 249 was not decisive: 249 has one more Attack IV and a slightly better Great League stat product, while 248 has one more Defense and HP IV. Compare both with 237 for registration and role before selecting. No family-specific research hold or intended trade identified; an evolution may advance Precious Paths. No transfer or evolution confirmed.
 - Machop family review, December 25: hold existing Machamp and Max-capable specimens while separately reviewing regular raid and Max roles, as well as Machoke 855 CP and previously protected Machop 132 CP. [GO Hub PvP IV checker](https://db.pokemongohub.net/tools/pvp-iv-checker), regular Machamp from Machop 295 CP 9/9/5, Great League, level 50 maximum without Best Buddy, all 4,096 spreads: #2788, 94.20% stat product, level 18, 1473 CP. Stat product is not win rate; evolved CP is unverified. [GO Hub](https://db.pokemongohub.net/pokemon/68/pvp) ranks regular Machamp #81 Great League. User reports 295 has no special attributes or personal keep reason; it is a transfer candidate, not approved or confirmed, with existing evolved Machamp covering the immediate raid role. No family-specific research hold or intended trade identified; an evolution could advance Precious Paths and untracked needs remain possible. No transfer or investment confirmed.
+- Machop update, December 26: after an alternative evolution, user confirmed transferring Machop 295 CP 9/9/5. Other Machop-family holds remain.
 - Delibird review, December 25: user reports only 576 CP 14/11/0 and existing 865 CP 10/8/12 have costumes, both the same small bow. The six other recent specimens have no costumes. Keep 865 for its costume; user confirmed transferring 576 and the six others (629, 407, 163, 133, 76 and 14). Delibird does not evolve and is a poor raid and PvP option according to [GO Hub](https://db.pokemongohub.net/pokemon/225); the [Winter Holiday event](https://pokemongo.com/en/news/winter-holiday-2026) features costumed Delibird.
 
 ### Verification notes
